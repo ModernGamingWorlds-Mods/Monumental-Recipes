@@ -178,3 +178,13 @@
 ## Version 1.0.48
 - (1.20.1) Fixed Environmental core/tech recipe issues 
 - Bumped version
+
+## Version 1.0.49
+- (1.20.1) Added custom Monumental Recipes tag to Industrial Foregoing Insertion upgrade
+- (1.20.1) Added custom Monumental Recipes tag to Industrial Foregoing Blinking upgrade
+- (1.20.1) Added custom Monumental Recipes tag to Industrial Foregoing Bouncing upgrade
+- (1.20.1) Added custom Monumental Recipes tag to Industrial Foregoing Splitting upgrade
+- (1.20.1) Added custom Monumental Recipes tag to Industrial Foregoing Extraction upgrade
+- (1.20.1) Added custom Monumental Recipes tag to Industrial Foregoing Dropping upgrade
+- (1.20.1) Added custom Monumental Recipes tag to Industrial Foregoing Detection upgrade
+- Bumped version
