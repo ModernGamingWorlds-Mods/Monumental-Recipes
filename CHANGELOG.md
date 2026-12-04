@@ -188,3 +188,8 @@
 - (1.20.1) Added custom Monumental Recipes tag to Industrial Foregoing Dropping upgrade
 - (1.20.1) Added custom Monumental Recipes tag to Industrial Foregoing Detection upgrade
 - Bumped version
+
+## Version 1.0.50
+- (1.20.1) Added custom Monumental Recipes tag to Industrial Foregoing Insertion upgrade
+- Updated gradle version to 9.9.3
+- Bumped version
