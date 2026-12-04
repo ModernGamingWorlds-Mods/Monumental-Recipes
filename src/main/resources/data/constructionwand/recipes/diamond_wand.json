@@ -1,7 +1,7 @@
 {
   "type": "minecraft:smithing_transform",
   "base": {
-    "item": "constructionwand:iron_wand"
+    "item": "constructionwand:gold_wand"
   },
   "addition": {
     "item": "notenoughwands:wand_core"
@@ -10,7 +10,7 @@
     "item": "constructionwand:diamond_wand"
   },
   "template": {
-    "tag": "forge:plates/gold"
+    "tag": "forge:plates/diamond"
   },
   "conditions": [
     {
@@ -20,10 +20,6 @@
     {
       "type": "forge:mod_loaded",
       "modid": "notenoughwands"
-    },
-    {
-      "type": "forge:mod_loaded",
-      "modid": "thermal"
     }
   ]
 }

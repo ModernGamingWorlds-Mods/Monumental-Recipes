@@ -1,7 +1,7 @@
 {
   "type": "minecraft:smithing_transform",
   "base": {
-    "tag": "quark:stone_tool_materials"
+    "item": "constructionwand:wood_wand"
   },
   "addition": {
     "item": "notenoughwands:wand_core"
@@ -20,10 +20,6 @@
     {
       "type": "forge:mod_loaded",
       "modid": "notenoughwands"
-    },
-    {
-      "type": "forge:mod_loaded",
-      "modid": "quark"
     }
   ]
 }
