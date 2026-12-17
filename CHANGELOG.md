@@ -193,3 +193,7 @@
 - (1.20.1) Added custom Monumental Recipes tag to Industrial Foregoing Insertion upgrade
 - Updated gradle version to 9.9.3
 - Bumped version
+
+## Version 1.0.51
+- (1.20.1) Fixed more mod recipes missing tags
+- Bumped version
