@@ -1,0 +1,43 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersdelight"
+    },
+	{
+      "type": "forge:mod_loaded",
+      "modid": "aquaculture"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "aquaculture:sushi"
+    },
+    {
+      "item": "aquaculture:sushi"
+    },
+    {
+      "item": "aquaculture:sushi"
+    },
+    {
+      "item": "aquaculturedelight:raw_fish_fillet_roll"
+    },
+    {
+      "item": "aquaculturedelight:raw_fish_fillet_roll"
+    },
+    {
+      "item": "aquaculturedelight:fried_perch_roll"
+    },
+    {
+      "item": "aquaculturedelight:fried_perch_roll"
+    },
+    {
+      "tag": "forge:bowls"
+    }
+  ],
+  "result": {
+    "item": "aquaculturedelight:fish_roll_medley",
+    "count": 1
+  }
+}
