@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SS ",
+    "IIH",
+    "I  "
+  ],
+  "key": {
+    "S": {
+      "item": "alexsmobs:stink_bottle"
+    },
+    "I": {
+      "tag": "forge:ingots/iron"
+    },
+    "H": {
+      "tag": "monumental_recipes:hoppers"
+    }
+  },
+  "result": {
+    "item": "alexsmobs:stink_ray",
+    "count": 1
+  }
+}

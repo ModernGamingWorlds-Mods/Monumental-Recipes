@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " N ",
+    "S S",
+    "OOO"
+  ],
+  "key": {
+    "N": {
+      "tag": "forge:nether_stars"
+    },
+    "S": {
+      "item": "alexsmobs:farseer_arm"
+    },
+    "O": {
+      "tag": "forge:obsidian"
+    }
+  },
+  "result": {
+    "item": "alexsmobs:transmutation_table",
+    "count": 1
+  }
+}
