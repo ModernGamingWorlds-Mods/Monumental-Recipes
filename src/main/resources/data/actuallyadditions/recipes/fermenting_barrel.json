@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "actuallyadditions:enori_crystal"
+    },
+    "C": {
+      "tag": "forge:crops/canola"
+    },
+    "L": {
+      "tag": "minecraft:logs"
+    },
+    "W": {
+      "item": "actuallyadditions:wood_casing"
+    }
+  },
+  "pattern": [
+    "LAL",
+    "LCL",
+    "LWL"
+  ],
+  "result": {
+    "item": "actuallyadditions:fermenting_barrel"
+  },
+  "show_notification": true
+}

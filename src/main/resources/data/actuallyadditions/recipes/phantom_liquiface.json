@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": {
+      "tag": "forge:buckets/empty"
+    },
+    "I": {
+      "item": "actuallyadditions:phantom_itemface"
+    }
+  },
+  "pattern": [
+    "BIB"
+  ],
+  "result": {
+    "item": "actuallyadditions:phantom_liquiface"
+  },
+  "show_notification": true
+}
