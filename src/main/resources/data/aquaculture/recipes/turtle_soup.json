@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "aquaculture:turtle"
+    },
+    {
+      "tag": "forge:buckets/water"
+    },
+    {
+      "tag": "forge:bowls"
+    }
+  ],
+  "result": {
+    "item": "aquaculture:turtle_soup"
+  }
+}
