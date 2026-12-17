@@ -16,7 +16,7 @@
       "item": "mysticalagriculture:air_essence"
     },
     {
-      "item": "minecraft:bucket"
+      "item": "forge:buckets/empty"
     },
     {
       "item": "minecraft:snow_block"

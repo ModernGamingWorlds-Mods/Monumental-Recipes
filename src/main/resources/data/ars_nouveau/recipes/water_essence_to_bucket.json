@@ -16,7 +16,7 @@
       "item": "mysticalagriculture:water_essence"
     },
     {
-      "item": "minecraft:bucket"
+      "tag": "forge:buckets/empty"
     }
   ],
   "result": {
