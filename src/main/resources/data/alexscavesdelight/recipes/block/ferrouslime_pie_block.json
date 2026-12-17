@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "alexscavesdelight:cooked_ferrouslime_ball"
+    },
+    {
+      "tag": "forge:milk"
+    },
+    {
+      "item": "alexscavesdelight:cooked_ferrouslime_ball"
+    },
+    {
+      "tag": "forge:cooked_mutton"
+    },
+    {
+      "tag": "forge:cooked_mutton"
+    },
+    {
+      "tag": "forge:cooked_mutton"
+    },
+    {
+      "tag": "forge:crops/onion"
+    },
+    {
+      "tag": "forge:bowls"
+    },
+    {
+      "tag": "forge:crops/onion"
+    }
+  ],
+  "result": {
+    "item": "alexscavesdelight:ferrouslime_pie_block"
+  }
+}
