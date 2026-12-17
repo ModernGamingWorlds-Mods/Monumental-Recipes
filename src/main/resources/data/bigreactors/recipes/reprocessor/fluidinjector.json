@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "1": {
+      "tag": "monumental_recipes:pistons"
+    },
+    "2": {
+      "tag": "forge:gems/prismarine"
+    },
+    "3": {
+      "tag": "forge:gems/lapis"
+    },
+    "C": {
+      "item": "bigreactors:reprocessorcasing"
+    }
+  },
+  "pattern": [
+    "C2C",
+    "313",
+    "C2C"
+  ],
+  "result": {
+    "item": "bigreactors:reprocessorfluidinjector"
+  },
+  "show_notification": true
+}

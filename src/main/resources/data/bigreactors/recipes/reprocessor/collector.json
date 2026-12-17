@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "1": {
+      "tag": "monumental_recipes:hoppers"
+    },
+    "2": {
+      "tag": "forge:ingots/iron"
+    },
+    "3": {
+      "tag": "forge:ingots/netherite"
+    },
+    "C": {
+      "item": "bigreactors:reprocessorcasing"
+    }
+  },
+  "pattern": [
+    "C2C",
+    "313",
+    "C2C"
+  ],
+  "result": {
+    "item": "bigreactors:reprocessorcollector"
+  },
+  "show_notification": true
+}

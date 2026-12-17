@@ -1,0 +1,40 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:mod_loaded",
+          "modid": "mekanism"
+        }
+      ],
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "category": "building",
+        "key": {
+          "B": {
+            "tag": "forge:buckets/lava"
+          },
+          "C": {
+            "item": "bigreactors:reinforced_reactorcasing"
+          },
+          "S": {
+            "tag": "forge:buckets/water"
+          },
+          "X": {
+            "item": "minecraft:emerald_block"
+          }
+        },
+        "pattern": [
+          "CSC",
+          "BXB",
+          "CSC"
+        ],
+        "result": {
+          "item": "bigreactors:reinforced_reactorfluidport_mekanism_passive"
+        },
+        "show_notification": true
+      }
+    }
+  ]
+}
