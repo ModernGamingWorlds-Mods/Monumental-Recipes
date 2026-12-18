@@ -1,0 +1,10 @@
+{
+  "type": "botania:mana_infusion",
+  "input": {
+    "tag": "monumental_recipes:pistons"
+  },
+  "mana": 15000,
+  "output": {
+    "item": "botania:piston_relay"
+  }
+}

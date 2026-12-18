@@ -1,0 +1,21 @@
+{
+  "type": "botania:brew",
+  "brew": "botania:bloodthirst",
+  "ingredients": [
+    {
+      "tag": "forge:crops/nether_wart"
+    },
+    {
+      "item": "minecraft:fermented_spider_eye"
+    },
+    {
+      "item": "minecraft:lapis_lazuli"
+    },
+    {
+      "item": "minecraft:fire_charge"
+    },
+    {
+      "tag": "forge:ingots/iron"
+    }
+  ]
+}
