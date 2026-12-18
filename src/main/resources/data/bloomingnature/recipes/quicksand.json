@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": {
+      "item": "minecraft:sand"
+    },
+    "B": {
+      "tag": "forge:buckets/water"
+    }
+  },
+  "pattern": [
+    "###",
+    "#B#",
+    "###"
+  ],
+  "result": {
+    "count": 2,
+    "item": "bloomingnature:quicksand"
+  },
+  "show_notification": true
+}

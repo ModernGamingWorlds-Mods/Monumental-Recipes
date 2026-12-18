@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "#": {
+      "item": "minecraft:mud"
+    },
+    "B": {
+      "tag": "forge:buckets/water"
+    }
+  },
+  "pattern": [
+    "###",
+    "#B#",
+    "###"
+  ],
+  "result": {
+    "count": 2,
+    "item": "bloomingnature:marsh_block"
+  },
+  "show_notification": true
+}
