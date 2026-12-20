@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#A#",
+    "ABA",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/iron"
+    },
+    "A": {
+      "tag": "forge:ingots/yellorium"
+    },
+    "B": {
+      "tag": "forge:buckets/water"
+    }
+  },
+  "result": {
+    "item": "bigreactors:fluidizercasing",
+    "count": 1
+  }
+}
