@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "tools",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#D#"
+  ],
+  "key": {
+    "#": {
+      "item": "create:andesite_alloy"
+    },
+    "A": {
+      "tag": "forge:dusts/redstone"
+    },
+    "B": {
+      "tag": "forge:plates/brass"
+    },
+    "C": {
+      "tag": "minecraft:compasses"
+    },
+    "D": {
+      "item": "apokinetics:apokinetic_shard"
+    }
+  },
+  "result": {
+    "item": "apokinetics:factory_locator",
+    "count": 1
+  }
+}

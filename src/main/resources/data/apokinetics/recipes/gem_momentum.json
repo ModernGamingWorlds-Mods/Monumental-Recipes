@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "apokinetics:apokinetic_shard"
+    },
+    {
+      "item": "apotheosis:gem_dust"
+    },
+    {
+      "tag": "monumental_recipes:clocks"
+    },
+    {
+      "item": "minecraft:redstone_block"
+    },
+    {
+      "tag": "forge:storage_blocks/gold"
+    },
+    {
+      "item": "minecraft:firework_rocket"
+    }
+  ],
+  "result": {
+    "item": "apotheosis:gem",
+    "count": 1,
+    "nbt": "{gem:\"apokinetics:momentum\",affix_data:{rarity:\"apotheosis:common\"}}"
+  }
+}
