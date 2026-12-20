@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#D#"
+  ],
+  "key": {
+    "#": {
+      "item": "bigreactors:reinforced_reactorcasing"
+    },
+    "A": {
+      "tag": "forge:dusts/redstone"
+    },
+    "B": {
+      "tag": "forge:ingots/steel"
+    },
+    "C": {
+      "tag": "monumental_recipes:pistons"
+    },
+    "D": {
+      "tag": "forge:ingots/graphite"
+    }
+  },
+  "result": {
+    "item": "bigreactors:reinforced_reactorcontrolrod",
+    "count": 1
+  }
+}
