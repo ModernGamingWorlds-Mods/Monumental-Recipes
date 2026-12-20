@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "AAA"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:tools/shovels"
+    },
+    "A": {
+      "item": "minecraft:grass_block"
+    }
+  },
+  "result": {
+    "item": "minecraft:dirt_path",
+    "count": 64
+  }
+}
