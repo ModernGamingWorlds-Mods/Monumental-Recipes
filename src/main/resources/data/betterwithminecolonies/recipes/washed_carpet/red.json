@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#A#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:red_carpet"
+    },
+    "A": {
+      "tag": "forge:buckets/water"
+    }
+  },
+  "result": {
+    "item": "minecraft:white_carpet",
+    "count": 8
+  }
+}
