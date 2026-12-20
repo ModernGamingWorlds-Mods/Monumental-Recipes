@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DED"
+  ],
+  "key": {
+    "#": {
+      "item": "ars_nouveau:sourceberry_bush"
+    },
+    "A": {
+      "item": "arsdelight:arch_sauce"
+    },
+    "B": {
+      "item": "ars_nouveau:magebloom"
+    },
+    "C": {
+      "item": "arsdelight:grilled_wilden_meat"
+    },
+    "D": {
+      "tag": "forge:salad_ingredients/cabbage"
+    },
+    "E": {
+      "tag": "forge:bowls"
+    }
+  },
+  "result": {
+    "item": "arsdelight:wilden_salad",
+    "count": 1
+  }
+}
