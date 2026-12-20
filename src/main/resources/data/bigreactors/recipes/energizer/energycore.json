@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "item": "bigreactors:anglesite_crystal"
+    },
+    "A": {
+      "tag": "forge:storage_blocks/redstone"
+    },
+    "B": {
+      "tag": "monumental_recipes:eyes"
+    },
+    "C": {
+      "tag": "forge:storage_blocks/magentite"
+    }
+  },
+  "result": {
+    "item": "bigreactors:energycore",
+    "count": 1
+  }
+}
