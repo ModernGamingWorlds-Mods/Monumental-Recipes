@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    " B ",
+    "CDC"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:echo_shard"
+    },
+    "A": {
+      "item": "minecraft:daylight_detector"
+    },
+    "B": {
+      "item": "minecraft:sculk_catalyst"
+    },
+    "C": {
+      "item": "minecraft:deepslate"
+    },
+    "D": {
+      "tag": "forge:buckets/empty"
+    }
+  },
+  "result": {
+    "item": "createsolar:sculk_panel",
+    "count": 1
+  }
+}
