@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "tag": "monumental_recipes:pistons"
+    },
+    "A": {
+      "tag": "forge:ingots/draconium"
+    },
+    "B": {
+      "item": "draconicevolution:draconium_core"
+    },
+    "C": {
+      "item": "draconicevolution:module_core"
+    }
+  },
+  "result": {
+    "item": "draconicevolution:item_draconium_aoe",
+    "count": 1
+  }
+}

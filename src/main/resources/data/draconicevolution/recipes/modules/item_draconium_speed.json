@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/iron"
+    },
+    "A": {
+      "type": "forge:nbt",
+      "count": 1,
+      "item": "minecraft:potion",
+      "nbt": "{Potion:\"minecraft:swiftness\"}"
+    },
+    "B": {
+      "tag": "monumental_recipes:clocks"
+    },
+    "C": {
+      "item": "draconicevolution:module_core"
+    }
+  },
+  "result": {
+    "item": "draconicevolution:item_draconium_speed",
+    "count": 1
+  }
+}

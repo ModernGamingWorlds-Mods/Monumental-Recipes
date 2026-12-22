@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "D#D"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/draconium"
+    },
+    "A": {
+      "item": "minecraft:golden_boots"
+    },
+    "B": {
+      "item": "draconicevolution:draconium_core"
+    },
+    "C": {
+      "item": "draconicevolution:module_core"
+    },
+    "D": {
+      "tag": "monumental_recipes:pistons"
+    }
+  },
+  "result": {
+    "item": "draconicevolution:item_wyvern_hill_step",
+    "count": 1
+  }
+}

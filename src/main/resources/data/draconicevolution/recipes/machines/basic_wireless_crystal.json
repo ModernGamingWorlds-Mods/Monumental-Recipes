@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:ender_pearl"
+    },
+    "A": {
+      "item": "draconicevolution:particle_generator"
+    },
+    "B": {
+      "tag": "monumental_recipes:eyes"
+    },
+    "C": {
+      "item": "draconicevolution:basic_relay_crystal"
+    }
+  },
+  "result": {
+    "item": "draconicevolution:basic_wireless_crystal",
+    "count": 1
+  }
+}

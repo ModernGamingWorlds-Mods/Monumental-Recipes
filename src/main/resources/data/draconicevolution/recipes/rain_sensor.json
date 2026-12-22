@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "ABA",
+    "CCC"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:buckets/empty"
+    },
+    "A": {
+      "tag": "forge:dusts/redstone"
+    },
+    "B": {
+      "item": "minecraft:stone_pressure_plate"
+    },
+    "C": {
+      "item": "minecraft:stone_slab"
+    }
+  },
+  "result": {
+    "item": "draconicevolution:rain_sensor",
+    "count": 1
+  }
+}
