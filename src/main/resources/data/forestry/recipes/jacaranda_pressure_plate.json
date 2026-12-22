@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "#",
+    "A",
+    "B"
+  ],
+  "key": {
+    "#": [
+      {
+        "item": "forestry:jacaranda_planks"
+      },
+      {
+        "item": "forestry:jacaranda_fireproof_planks"
+      }
+    ],
+    "A": {
+      "tag": "monumental_recipes:tools/hammers"
+    },
+    "B": {
+      "item": "forestry:jacaranda_fireproof_planks"
+    }
+  },
+  "result": {
+    "item": "forestry:jacaranda_pressure_plate",
+    "count": 1
+  }
+}
