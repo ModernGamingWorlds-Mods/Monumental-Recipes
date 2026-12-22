@@ -197,3 +197,7 @@
 ## Version 1.0.51
 - (1.20.1) Fixed more mod recipes missing tags
 - Bumped version
+
+## Version 1.0.52
+- (1.20.1) Recipe revamp pt1
+- Bumped version
