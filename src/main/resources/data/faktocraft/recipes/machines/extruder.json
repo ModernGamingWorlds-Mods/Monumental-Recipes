@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "faktocraft_machines",
+  "pattern": [
+    " # ",
+    "ABA",
+    "CDC"
+  ],
+  "key": {
+    "#": {
+      "tag": "monumental_recipes:pistons"
+    },
+    "A": {
+      "item": "faktocraft:fluid_cell"
+    },
+    "B": {
+      "item": "faktocraft:basic_machine_casing"
+    },
+    "C": {
+      "tag": "forge:plates/tin"
+    },
+    "D": {
+      "item": "faktocraft:electronic_circuit"
+    }
+  },
+  "result": {
+    "item": "faktocraft:extruder",
+    "count": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "faktocraft_pipes",
+  "pattern": [
+    "#",
+    "A",
+    "B"
+  ],
+  "key": {
+    "#": {
+      "item": "faktocraft:electronic_circuit"
+    },
+    "A": {
+      "tag": "forge:workbenches"
+    },
+    "B": {
+      "item": "faktocraft:stone_pipe"
+    }
+  },
+  "result": {
+    "item": "faktocraft:craft_pipe",
+    "count": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "faktocraft_machines",
+  "pattern": [
+    "###",
+    "ABA",
+    "CDC"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plates/iron"
+    },
+    "A": {
+      "tag": "forge:buckets/empty"
+    },
+    "B": {
+      "item": "faktocraft:basic_machine_casing"
+    },
+    "C": {
+      "item": "faktocraft:electric_motor"
+    },
+    "D": {
+      "item": "faktocraft:electronic_circuit"
+    }
+  },
+  "result": {
+    "item": "faktocraft:ore_washing_plant",
+    "count": 1
+  }
+}

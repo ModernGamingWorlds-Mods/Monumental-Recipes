@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "faktocraft",
+  "ingredients": [
+    {
+      "item": "faktocraft:electronic_circuit"
+    },
+    {
+      "tag": "forge:dusts/redstone"
+    },
+    {
+      "tag": "monumental_recipes:hoppers"
+    },
+    {
+      "item": "minecraft:string"
+    }
+  ],
+  "result": {
+    "item": "faktocraft:module_collector",
+    "count": 1
+  }
+}

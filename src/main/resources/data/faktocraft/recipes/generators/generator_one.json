@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "faktocraft",
+  "pattern": [
+    " # ",
+    "ABA",
+    " C "
+  ],
+  "key": {
+    "#": {
+      "item": "faktocraft:battery"
+    },
+    "A": {
+      "item": "faktocraft:basic_capacitor"
+    },
+    "B": {
+      "item": "faktocraft:basic_machine_casing"
+    },
+    "C": {
+      "tag": "forge:furnaces"
+    }
+  },
+  "result": {
+    "item": "faktocraft:generator",
+    "count": 1
+  }
+}

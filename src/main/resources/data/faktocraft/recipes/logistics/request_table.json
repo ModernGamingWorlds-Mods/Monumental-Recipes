@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "faktocraft",
+  "pattern": [
+    "#A#",
+    "BC#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plates/steel"
+    },
+    "A": {
+      "tag": "forge:workbenches"
+    },
+    "B": {
+      "tag": "forge:chests/wooden"
+    },
+    "C": {
+      "item": "faktocraft:electronic_circuit"
+    }
+  },
+  "result": {
+    "item": "faktocraft:request_table",
+    "count": 1
+  }
+}
