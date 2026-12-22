@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "ABA",
+    "AAA"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:black_stained_glass"
+    },
+    "A": {
+      "tag": "balm:iron_ingots"
+    },
+    "B": {
+      "tag": "forge:furnaces"
+    }
+  },
+  "result": {
+    "item": "cookingforblockheads:oven",
+    "count": 1
+  }
+}
