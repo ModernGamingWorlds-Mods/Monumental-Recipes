@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:carved_pumpkin"
+    },
+    {
+      "tag": "forge:furnaces"
+    }
+  ],
+  "result": {
+    "item": "ironfurnaces:item_spooky",
+    "count": 1
+  }
+}
