@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:bowls"
+    },
+    {
+      "tag": "forge:salad_ingredients"
+    },
+    {
+      "tag": "forge:salad_ingredients"
+    },
+    {
+      "item": "delightful:cactus_steak"
+    },
+    {
+      "tag": "forge:crops/carrot"
+    },
+    {
+      "tag": "forge:fruits/salmonberries"
+    },
+    {
+      "tag": "forge:cooked_nuts"
+    }
+  ],
+  "result": {
+    "item": "delightful:field_salad",
+    "count": 1
+  }
+}
