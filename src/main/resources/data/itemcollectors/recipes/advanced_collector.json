@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    " A ",
+    "BBB"
+  ],
+  "key": {
+    "#": {
+      "tag": "monumental_recipes:eyes"
+    },
+    "A": {
+      "item": "itemcollectors:basic_collector"
+    },
+    "B": {
+      "tag": "forge:obsidian"
+    }
+  },
+  "result": {
+    "item": "itemcollectors:advanced_collector",
+    "count": 1
+  }
+}
