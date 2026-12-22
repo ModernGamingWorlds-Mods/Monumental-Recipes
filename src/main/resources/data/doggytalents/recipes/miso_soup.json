@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "doggytalents:miso_paste"
+    },
+    {
+      "item": "doggytalents:tofu"
+    },
+    {
+      "tag": "forge:bowls"
+    },
+    {
+      "item": "minecraft:dried_kelp"
+    }
+  ],
+  "result": {
+    "item": "doggytalents:miso_soup",
+    "count": 1
+  }
+}

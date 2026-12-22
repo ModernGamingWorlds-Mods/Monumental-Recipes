@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "# #",
+    "ABA",
+    "BAB"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:string"
+    },
+    "A": {
+      "tag": "forge:leather"
+    },
+    "B": {
+      "item": "minecraft:white_wool"
+    }
+  },
+  "result": {
+    "item": "doggytalents:cape_coloured",
+    "count": 1
+  }
+}

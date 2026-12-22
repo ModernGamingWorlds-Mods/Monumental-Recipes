@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#A#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/iron"
+    },
+    "A": {
+      "tag": "forge:buckets/water"
+    }
+  },
+  "result": {
+    "item": "doggytalents:dog_bath",
+    "count": 1
+  }
+}

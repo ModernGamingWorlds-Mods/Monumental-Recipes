@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "ABA",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:brown_dye"
+    },
+    "A": {
+      "tag": "forge:leather"
+    },
+    "B": {
+      "item": "minecraft:phantom_membrane"
+    }
+  },
+  "result": {
+    "item": "doggytalents:bat_wings",
+    "count": 1
+  }
+}

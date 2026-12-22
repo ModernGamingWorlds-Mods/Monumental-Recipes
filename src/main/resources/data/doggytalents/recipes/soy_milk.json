@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "item": "doggytalents:soy_beans_dried"
+    },
+    "A": {
+      "tag": "forge:bowls"
+    }
+  },
+  "result": {
+    "item": "doggytalents:soy_milk",
+    "count": 1
+  }
+}

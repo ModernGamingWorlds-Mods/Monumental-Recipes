@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "# #",
+    "#A#",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:leather"
+    },
+    "A": {
+      "tag": "minecraft:wool"
+    }
+  },
+  "result": {
+    "item": "doggytalents:leather_jacket",
+    "count": 1
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:bowls"
+    },
+    {
+      "item": "doggytalents:uncooked_rice"
+    },
+    {
+      "item": "doggytalents:uncooked_rice"
+    },
+    {
+      "item": "doggytalents:uncooked_rice"
+    },
+    {
+      "item": "doggytalents:uncooked_rice"
+    },
+    {
+      "item": "doggytalents:uncooked_rice"
+    }
+  ],
+  "result": {
+    "item": "doggytalents:uncooked_rice_bowl",
+    "count": 1
+  }
+}
