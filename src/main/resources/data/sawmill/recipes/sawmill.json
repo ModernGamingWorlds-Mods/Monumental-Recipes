@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "builting",
+  "pattern": [
+    "###",
+    "ABA",
+    "CCC"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:rods/wooden"
+    },
+    "A": {
+      "tag": "minecraft:wooden_fences"
+    },
+    "B": {
+      "tag": "forge:ingots/iron"
+    },
+    "C": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "result": {
+    "item": "sawmill:sawmill",
+    "count": 1
+  }
+}
