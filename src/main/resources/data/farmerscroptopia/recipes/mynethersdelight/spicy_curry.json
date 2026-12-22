@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:cooking_pots"
+    },
+    {
+      "tag": "mynethersdelight:curry_meats"
+    },
+    {
+      "tag": "forge:milk"
+    },
+    {
+      "tag": "mynethersdelight:hot_spice"
+    },
+    {
+      "tag": "forge:crops/rice"
+    },
+    {
+      "tag": "forge:vegetables"
+    },
+    [
+      {
+        "item": "minecraft:pumpkin"
+      },
+      {
+        "item": "farmersdelight:pumpkin_slice"
+      }
+    ],
+    {
+      "tag": "forge:bowls"
+    }
+  ],
+  "result": {
+    "item": "mynethersdelight:spicy_curry",
+    "count": 1
+  }
+}

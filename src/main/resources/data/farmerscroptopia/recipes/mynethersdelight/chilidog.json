@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:cooking_pots"
+    },
+    {
+      "tag": "mynethersdelight:hot_spice"
+    },
+    [
+      {
+        "item": "mynethersdelight:minced_strider"
+      },
+      {
+        "item": "farmersdelight:minced_beef"
+      }
+    ],
+    {
+      "item": "minecraft:nether_wart"
+    },
+    {
+      "item": "mynethersdelight:hotdog"
+    }
+  ],
+  "result": {
+    "item": "mynethersdelight:chilidog",
+    "count": 1
+  }
+}

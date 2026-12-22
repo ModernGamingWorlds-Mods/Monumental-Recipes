@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:cooking_pots"
+    },
+    {
+      "item": "mynethersdelight:ghasta"
+    },
+    {
+      "item": "mynethersdelight:ghasta"
+    },
+    {
+      "item": "minecraft:paper"
+    }
+  ],
+  "result": {
+    "item": "mynethersdelight:fries_ghasta",
+    "count": 1
+  }
+}

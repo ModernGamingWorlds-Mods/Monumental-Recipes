@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:cooking_pots"
+    },
+    {
+      "tag": "forge:nuts"
+    },
+    {
+      "item": "supplementaries:sugar_cube"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "result": {
+    "item": "delightful:nut_butter_bottle",
+    "count": 1
+  }
+}

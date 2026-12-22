@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "forge:cooking_pots"
+    },
+    {
+      "tag": "forge:boiled_egg"
+    },
+    {
+      "tag": "forge:boiled_egg"
+    },
+    [
+      {
+        "item": "farmersdelight:minced_beef"
+      },
+      {
+        "item": "mynethersdelight:hoglin_sausage"
+      }
+    ],
+    {
+      "tag": "forge:bread"
+    },
+    {
+      "tag": "forge:bowls"
+    }
+  ],
+  "result": {
+    "item": "mynethersdelight:scotch_eggs",
+    "count": 1
+  }
+}
