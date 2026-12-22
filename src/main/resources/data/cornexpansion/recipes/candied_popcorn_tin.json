@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "cornexpansion:candied_popcorn"
+    },
+    {
+      "item": "cornexpansion:candied_popcorn"
+    },
+    {
+      "item": "cornexpansion:candied_popcorn"
+    },
+    {
+      "item": "cornexpansion:candied_popcorn"
+    },
+    {
+      "item": "cornexpansion:candied_popcorn"
+    },
+    {
+      "item": "cornexpansion:candied_popcorn"
+    },
+    {
+      "item": "cornexpansion:candied_popcorn"
+    },
+    {
+      "item": "cornexpansion:candied_popcorn"
+    },
+    {
+      "tag": "forge:buckets/empty"
+    }
+  ],
+  "result": {
+    "item": "cornexpansion:candied_popcorn_tin",
+    "count": 1
+  }
+}
