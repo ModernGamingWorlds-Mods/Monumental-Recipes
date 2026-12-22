@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#D#"
+  ],
+  "key": {
+    "#": {
+      "item": "pneumaticcraft:pressure_chamber_wall"
+    },
+    "A": {
+      "item": "pneumaticcraft:omnidirectional_hopper"
+    },
+    "B": {
+      "item": "minecraft:ender_pearl"
+    },
+    "C": {
+      "tag": "forge:nether_stars"
+    },
+    "D": {
+      "item": "pneumaticcraft:advanced_pressure_tube"
+    }
+  },
+  "result": {
+    "item": "pneumaticcraft:aerial_interface",
+    "count": 1
+  }
+}

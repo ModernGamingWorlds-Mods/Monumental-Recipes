@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " # ",
+    "#A#",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "item": "pneumaticcraft:turbine_rotor"
+    },
+    "A": {
+      "tag": "forge:tools/swords"
+    }
+  },
+  "result": {
+    "item": "pneumaticcraft:guard_drone",
+    "count": 1
+  }
+}

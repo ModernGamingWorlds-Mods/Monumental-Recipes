@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " #",
+    "A "
+  ],
+  "key": {
+    "#": {
+      "type": "pneumaticcraft:no_nbt",
+      "count": 1,
+      "item": "pneumaticcraft:reinforced_chest"
+    },
+    "A": {
+      "tag": "forge:rods/wooden"
+    }
+  },
+  "result": {
+    "item": "pneumaticcraft:reinforced_chest_kit",
+    "count": 1
+  }
+}

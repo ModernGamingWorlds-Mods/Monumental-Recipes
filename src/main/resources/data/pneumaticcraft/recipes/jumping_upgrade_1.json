@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#D#"
+  ],
+  "key": {
+    "#": {
+      "tag": "pneumaticcraft:upgrade_components"
+    },
+    "A": {
+      "item": "pneumaticcraft:pneumatic_cylinder"
+    },
+    "B": {
+      "item": "pneumaticcraft:vortex_cannon"
+    },
+    "C": {
+      "item": "pneumaticcraft:pressure_tube"
+    },
+    "D": {
+      "tag": "monumental_recipes:pistons"
+    }
+  },
+  "result": {
+    "item": "pneumaticcraft:jumping_upgrade_1",
+    "count": 1
+  }
+}

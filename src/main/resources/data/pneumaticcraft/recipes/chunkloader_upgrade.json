@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BAB",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "tag": "pneumaticcraft:upgrade_components"
+    },
+    "A": {
+      "item": "pneumaticcraft:printed_circuit_board"
+    },
+    "B": {
+      "tag": "monumental_recipes:eyes"
+    }
+  },
+  "result": {
+    "item": "pneumaticcraft:chunkloader_upgrade",
+    "count": 1
+  }
+}

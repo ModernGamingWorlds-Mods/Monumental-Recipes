@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    " B "
+  ],
+  "key": {
+    "#": {
+      "tag": "monumental_recipes:pistons"
+    },
+    "A": {
+      "item": "pneumaticcraft:pneumatic_cylinder"
+    },
+    "B": {
+      "type": "forge:nbt",
+      "count": 1,
+      "item": "minecraft:potion",
+      "nbt": "{Potion:\"minecraft:leaping\"}"
+    },
+    "C": {
+      "item": "pneumaticcraft:jumping_upgrade_2"
+    }
+  },
+  "result": {
+    "item": "pneumaticcraft:jumping_upgrade_3",
+    "count": 1
+  }
+}

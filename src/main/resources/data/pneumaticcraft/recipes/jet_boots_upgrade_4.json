@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "D D"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:phantom_membrane"
+    },
+    "A": {
+      "tag": "forge:nether_stars"
+    },
+    "B": {
+      "item": "pneumaticcraft:vortex_cannon"
+    },
+    "C": {
+      "item": "pneumaticcraft:jet_boots_upgrade_3"
+    },
+    "D": {
+      "type": "forge:nbt",
+      "count": 1,
+      "item": "minecraft:potion",
+      "nbt": "{Potion:\"minecraft:long_slow_falling\"}"
+    }
+  },
+  "result": {
+    "item": "pneumaticcraft:jet_boots_upgrade_4",
+    "count": 1
+  }
+}

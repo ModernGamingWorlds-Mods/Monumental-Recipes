@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "monumental_recipes:hoppers"
+    },
+    {
+      "item": "pneumaticcraft:pressure_chamber_wall"
+    },
+    {
+      "item": "pneumaticcraft:pressure_chamber_wall"
+    }
+  ],
+  "result": {
+    "item": "pneumaticcraft:pressure_chamber_interface",
+    "count": 2
+  }
+}

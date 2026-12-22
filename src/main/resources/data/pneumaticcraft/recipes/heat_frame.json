@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#A#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/compressed_iron"
+    },
+    "A": {
+      "tag": "forge:furnaces"
+    }
+  },
+  "result": {
+    "item": "pneumaticcraft:heat_frame",
+    "count": 1
+  }
+}

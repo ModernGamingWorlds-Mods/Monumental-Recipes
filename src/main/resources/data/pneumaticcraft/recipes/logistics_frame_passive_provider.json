@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#A#",
+    "#B#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:rods/wooden"
+    },
+    "A": {
+      "tag": "forge:dyes/red"
+    },
+    "B": {
+      "item": "pneumaticcraft:logistics_core"
+    }
+  },
+  "result": {
+    "item": "pneumaticcraft:logistics_frame_passive_provider",
+    "count": 8
+  }
+}

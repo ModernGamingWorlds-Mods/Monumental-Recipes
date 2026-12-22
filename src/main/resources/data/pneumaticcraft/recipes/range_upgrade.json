@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "ABA",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "tag": "pneumaticcraft:upgrade_components"
+    },
+    "A": {
+      "tag": "minecraft:arrows"
+    },
+    "B": {
+      "tag": "forge:tools/bows"
+    }
+  },
+  "result": {
+    "item": "pneumaticcraft:range_upgrade",
+    "count": 1
+  }
+}

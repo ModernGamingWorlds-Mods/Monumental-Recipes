@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCD",
+    "EEE"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/compressed_iron"
+    },
+    "A": {
+      "item": "minecraft:iron_trapdoor"
+    },
+    "B": {
+      "item": "pneumaticcraft:reinforced_brick_wall"
+    },
+    "C": {
+      "tag": "monumental_recipes:eyes"
+    },
+    "D": {
+      "item": "pneumaticcraft:pressure_tube"
+    },
+    "E": {
+      "item": "pneumaticcraft:reinforced_stone_slab"
+    }
+  },
+  "result": {
+    "item": "pneumaticcraft:vacuum_trap",
+    "count": 1
+  }
+}
