@@ -1,0 +1,9 @@
+{
+  "type": "occultism:spirit_fire",
+  "ingredient": {
+    "tag": "forge:books"
+  },
+  "result": {
+    "item": "occultism:taboo_book"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "occultism:book_of_binding_bound_djinni"
+    },
+    {
+      "tag": "forge:furnaces"
+    }
+  ],
+  "result": {
+    "item": "occultism:book_of_calling_djinni_manage_machine",
+    "count": 1
+  }
+}
