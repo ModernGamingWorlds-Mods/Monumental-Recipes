@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "#B#",
+    "CDC"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:glass"
+    },
+    "A": {
+      "item": "gendustry:receptacle"
+    },
+    "B": {
+      "item": "forestry:sturdy_machine"
+    },
+    "C": {
+      "tag": "forge:gears/bronze"
+    },
+    "D": {
+      "tag": "monumental_recipes:pistons"
+    }
+  },
+  "result": {
+    "item": "gendustry:industrial_apiary",
+    "count": 1
+  }
+}

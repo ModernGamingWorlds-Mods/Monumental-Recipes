@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DED"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/bronze"
+    },
+    "A": {
+      "tag": "monumental_recipes:hoppers"
+    },
+    "B": {
+      "item": "gendustry:power_module"
+    },
+    "C": {
+      "item": "forestry:sturdy_machine"
+    },
+    "D": {
+      "tag": "forge:gears/bronze"
+    },
+    "E": {
+      "item": "minecraft:cauldron"
+    }
+  },
+  "result": {
+    "item": "gendustry:mutagen_producer",
+    "count": 1
+  }
+}

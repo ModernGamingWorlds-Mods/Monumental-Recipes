@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#D#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:gears/bronze"
+    },
+    "A": {
+      "tag": "monumental_recipes:hoppers"
+    },
+    "B": {
+      "item": "gendustry:genetics_processor"
+    },
+    "C": {
+      "item": "forestry:sturdy_machine"
+    },
+    "D": {
+      "item": "gendustry:power_module"
+    }
+  },
+  "result": {
+    "item": "gendustry:dna_extractor",
+    "count": 1
+  }
+}
