@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:storage_blocks/coal"
+    },
+    "A": {
+      "tag": "monumental_recipes:pistons"
+    },
+    "B": {
+      "item": "minecraft:repeater"
+    },
+    "C": {
+      "tag": "forge:nuggets/copper"
+    }
+  },
+  "result": {
+    "item": "cyclic:generator_fuel",
+    "count": 1
+  }
+}

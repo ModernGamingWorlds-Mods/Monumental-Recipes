@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DDD"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/iron"
+    },
+    "A": {
+      "tag": "forge:gems/lapis"
+    },
+    "B": {
+      "item": "minecraft:dropper"
+    },
+    "C": {
+      "item": "cyclic:flint_block"
+    },
+    "D": {
+      "tag": "monumental_recipes:hoppers"
+    }
+  },
+  "result": {
+    "item": "cyclic:collector",
+    "count": 1
+  }
+}

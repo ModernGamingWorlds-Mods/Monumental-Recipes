@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "# #",
+    "ABA",
+    "CCC"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:nuggets/copper"
+    },
+    "A": {
+      "tag": "forge:buckets/empty"
+    },
+    "B": {
+      "item": "cyclic:placer"
+    },
+    "C": {
+      "item": "minecraft:cobblestone_slab"
+    }
+  },
+  "result": {
+    "item": "cyclic:placer_fluid",
+    "count": 1
+  }
+}

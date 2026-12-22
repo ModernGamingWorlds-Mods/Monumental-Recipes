@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:dyes/light_blue"
+    },
+    "A": {
+      "item": "minecraft:dropper"
+    },
+    "B": {
+      "tag": "monumental_recipes:pistons"
+    },
+    "C": {
+      "item": "cyclic:crafter"
+    }
+  },
+  "result": {
+    "item": "cyclic:packager",
+    "count": 1
+  }
+}

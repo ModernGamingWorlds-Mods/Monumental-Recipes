@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " #",
+    "A "
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:workbenches"
+    },
+    "A": {
+      "tag": "forge:rods/wooden"
+    }
+  },
+  "result": {
+    "item": "cyclic:crafting_stick",
+    "count": 1
+  }
+}

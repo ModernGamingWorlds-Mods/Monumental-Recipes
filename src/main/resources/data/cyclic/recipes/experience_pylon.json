@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DED"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:vine"
+    },
+    "A": {
+      "tag": "monumental_recipes:hoppers"
+    },
+    "B": {
+      "tag": "forge:dyes/lime"
+    },
+    "C": {
+      "item": "cyclic:fireball"
+    },
+    "D": {
+      "item": "minecraft:nether_brick"
+    },
+    "E": {
+      "tag": "forge:gems/amber"
+    }
+  },
+  "result": {
+    "item": "cyclic:experience_pylon",
+    "count": 1
+  }
+}

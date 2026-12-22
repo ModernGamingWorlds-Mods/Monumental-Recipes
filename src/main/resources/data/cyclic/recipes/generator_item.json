@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "tag": "monumental_recipes:hoppers"
+    },
+    "A": {
+      "tag": "forge:nuggets/copper"
+    },
+    "B": {
+      "item": "minecraft:repeater"
+    },
+    "C": {
+      "tag": "forge:storage_blocks/ender_eye"
+    }
+  },
+  "result": {
+    "item": "cyclic:generator_item",
+    "count": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:iron_bars"
+    },
+    "A": {
+      "tag": "forge:buckets/empty"
+    },
+    "B": {
+      "item": "minecraft:comparator"
+    },
+    "C": {
+      "tag": "forge:gems/amber"
+    }
+  },
+  "result": {
+    "item": "cyclic:wireless_fluid",
+    "count": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DDD"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:storage_blocks/iron"
+    },
+    "A": {
+      "tag": "forge:storage_blocks/lapis"
+    },
+    "B": {
+      "tag": "forge:buckets/empty"
+    },
+    "C": {
+      "item": "minecraft:comparator"
+    },
+    "D": {
+      "tag": "monumental_recipes:hoppers"
+    }
+  },
+  "result": {
+    "item": "cyclic:collector_fluid",
+    "count": 1
+  }
+}
