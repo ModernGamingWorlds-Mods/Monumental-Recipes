@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "ABA",
+    "A A"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:treated_wood_slab"
+    },
+    "A": {
+      "tag": "forge:rods/treated_wood"
+    },
+    "B": {
+      "tag": "forge:workbenches"
+    }
+  },
+  "result": {
+    "item": "immersiveengineering:craftingtable",
+    "count": 1
+  }
+}

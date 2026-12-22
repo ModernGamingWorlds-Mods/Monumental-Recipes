@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#D#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:treated_wood"
+    },
+    "A": {
+      "tag": "forge:dusts/redstone"
+    },
+    "B": {
+      "tag": "forge:ingots/iron"
+    },
+    "C": {
+      "item": "immersiveengineering:component_iron"
+    },
+    "D": {
+      "tag": "monumental_recipes:conveyors"
+    }
+  },
+  "result": {
+    "item": "immersiveengineering:sorter",
+    "count": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " #A",
+    " BA",
+    "CD "
+  ],
+  "key": {
+    "#": {
+      "item": "immersiveengineering:toolupgrade_drill_waterproof"
+    },
+    "A": {
+      "item": "immersiveengineering:wooden_grip"
+    },
+    "B": {
+      "item": "immersiveengineering:heavy_engineering"
+    },
+    "C": {
+      "item": "immersiveengineering:fluid_pipe"
+    },
+    "D": {
+      "tag": "forge:buckets/empty"
+    }
+  },
+  "result": {
+    "item": "immersiveengineering:chemthrower",
+    "count": 1
+  }
+}

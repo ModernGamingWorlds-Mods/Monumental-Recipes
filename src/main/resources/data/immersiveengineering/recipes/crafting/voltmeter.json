@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " # ",
+    "ABA"
+  ],
+  "key": {
+    "#": {
+      "tag": "minecraft:compasses"
+    },
+    "A": {
+      "tag": "forge:rods/wooden"
+    },
+    "B": {
+      "tag": "forge:ingots/copper"
+    }
+  },
+  "result": {
+    "item": "immersiveengineering:voltmeter",
+    "count": 1
+  }
+}

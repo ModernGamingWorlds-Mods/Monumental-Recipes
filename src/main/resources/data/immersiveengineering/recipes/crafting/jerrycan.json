@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " ##",
+    "#AA",
+    "#AA"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plates/iron"
+    },
+    "A": {
+      "tag": "forge:buckets/empty"
+    }
+  },
+  "result": {
+    "item": "immersiveengineering:jerrycan",
+    "count": 1
+  }
+}
