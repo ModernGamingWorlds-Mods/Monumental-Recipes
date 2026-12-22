@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "BCB",
+    " B "
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:kelp"
+    },
+    "A": {
+      "item": "experienceobelisk:primordial_assembly"
+    },
+    "B": {
+      "item": "experienceobelisk:whisperglass"
+    },
+    "C": {
+      "tag": "forge:buckets/water"
+    }
+  },
+  "result": {
+    "item": "experienceobelisk:flask_of_poseidon",
+    "count": 1
+  }
+}

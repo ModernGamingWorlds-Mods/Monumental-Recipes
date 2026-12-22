@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "BCB",
+    " B "
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:obsidian"
+    },
+    "A": {
+      "item": "experienceobelisk:primordial_assembly"
+    },
+    "B": {
+      "item": "experienceobelisk:whisperglass"
+    },
+    "C": {
+      "tag": "forge:buckets/empty"
+    }
+  },
+  "result": {
+    "item": "experienceobelisk:flask_of_chaos",
+    "count": 1
+  }
+}
