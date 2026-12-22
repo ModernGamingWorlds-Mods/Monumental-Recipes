@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "#B#",
+    "#C#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:glass"
+    },
+    "A": {
+      "tag": "forge:ingots/invar"
+    },
+    "B": {
+      "item": "railcraft:saltpeter_dust"
+    },
+    "C": {
+      "tag": "forge:buckets/water"
+    }
+  },
+  "result": {
+    "item": "railcraft:white_strengthened_glass",
+    "count": 6
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#A#",
+    "#B#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:cobblestone"
+    },
+    "A": {
+      "tag": "monumental_recipes:hoppers"
+    },
+    "B": {
+      "item": "railcraft:item_detector"
+    }
+  },
+  "result": {
+    "item": "railcraft:item_loader",
+    "count": 1
+  }
+}

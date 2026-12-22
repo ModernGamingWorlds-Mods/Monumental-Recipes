@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "ABA",
+    "#C#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:gears/steel"
+    },
+    "A": {
+      "tag": "monumental_recipes:pistons"
+    },
+    "B": {
+      "tag": "forge:workbenches"
+    },
+    "C": {
+      "item": "railcraft:charge_motor"
+    }
+  },
+  "result": {
+    "item": "railcraft:powered_rolling_machine",
+    "count": 1
+  }
+}

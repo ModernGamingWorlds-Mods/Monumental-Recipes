@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#AB",
+    "CDE"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:dyes/red"
+    },
+    "A": {
+      "tag": "forge:dyes/black"
+    },
+    "B": {
+      "item": "minecraft:bone_meal"
+    },
+    "C": {
+      "tag": "monumental_recipes:pistons"
+    },
+    "D": {
+      "item": "railcraft:receiver_circuit"
+    },
+    "E": {
+      "tag": "forge:ingots/iron"
+    }
+  },
+  "result": {
+    "item": "railcraft:switch_track_motor",
+    "count": 1
+  }
+}

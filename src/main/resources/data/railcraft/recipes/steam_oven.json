@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#A#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plates/steel"
+    },
+    "A": {
+      "tag": "forge:furnaces"
+    }
+  },
+  "result": {
+    "item": "railcraft:steam_oven",
+    "count": 4
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " # ",
+    "ABA",
+    " C "
+  ],
+  "key": {
+    "#": {
+      "tag": "minecraft:compasses"
+    },
+    "A": {
+      "item": "minecraft:stone_button"
+    },
+    "B": {
+      "tag": "forge:glass_panes"
+    },
+    "C": {
+      "tag": "forge:dusts/redstone"
+    }
+  },
+  "result": {
+    "item": "railcraft:signal_block_surveyor",
+    "count": 1
+  }
+}

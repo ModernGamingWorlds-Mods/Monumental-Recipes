@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BAB",
+    " C "
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:storage_blocks/steel"
+    },
+    "A": {
+      "item": "minecraft:minecart"
+    },
+    "B": {
+      "tag": "forge:furnaces"
+    },
+    "C": {
+      "item": "minecraft:chest_minecart"
+    }
+  },
+  "result": {
+    "item": "railcraft:tunnel_bore",
+    "count": 1
+  }
+}

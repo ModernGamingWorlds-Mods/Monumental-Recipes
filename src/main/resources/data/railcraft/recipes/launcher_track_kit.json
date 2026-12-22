@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "minecraft:planks"
+    },
+    {
+      "item": "railcraft:track_parts"
+    },
+    {
+      "tag": "monumental_recipes:pistons"
+    },
+    {
+      "tag": "forge:storage_blocks/steel"
+    },
+    {
+      "tag": "forge:storage_blocks/steel"
+    },
+    {
+      "tag": "forge:dusts/redstone"
+    }
+  ],
+  "result": {
+    "item": "railcraft:launcher_track_kit",
+    "count": 1
+  }
+}

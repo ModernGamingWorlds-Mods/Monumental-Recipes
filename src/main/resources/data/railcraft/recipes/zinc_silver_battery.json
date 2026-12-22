@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCD",
+    "BED"
+  ],
+  "key": {
+    "#": {
+      "item": "railcraft:charge_terminal"
+    },
+    "A": {
+      "item": "railcraft:charge_spool_medium"
+    },
+    "B": {
+      "item": "railcraft:zinc_electrode"
+    },
+    "C": {
+      "tag": "forge:dusts/saltpeter"
+    },
+    "D": {
+      "item": "railcraft:silver_electrode"
+    },
+    "E": {
+      "tag": "forge:buckets/water"
+    }
+  },
+  "result": {
+    "item": "railcraft:zinc_silver_battery",
+    "count": 1
+  }
+}

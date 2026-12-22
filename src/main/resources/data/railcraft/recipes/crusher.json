@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "ABA",
+    "#C#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:gems/diamond"
+    },
+    "A": {
+      "tag": "monumental_recipes:pistons"
+    },
+    "B": {
+      "tag": "forge:storage_blocks/steel"
+    },
+    "C": {
+      "item": "railcraft:charge_motor"
+    }
+  },
+  "result": {
+    "item": "railcraft:crusher",
+    "count": 4
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "# #",
+    "#B#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:glass"
+    },
+    "A": {
+      "tag": "monumental_recipes:hoppers"
+    },
+    "B": {
+      "item": "railcraft:detector_track_kit"
+    }
+  },
+  "result": {
+    "item": "railcraft:fluid_loader",
+    "count": 1
+  }
+}
