@@ -1,0 +1,8 @@
+{
+  "type": "actuallyadditions:solid_fuel",
+  "burn_time": 100,
+  "item": {
+    "tag": "forge:rods/wooden"
+  },
+  "total_energy": 2000
+}

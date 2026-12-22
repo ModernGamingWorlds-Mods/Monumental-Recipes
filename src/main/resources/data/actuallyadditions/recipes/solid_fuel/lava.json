@@ -1,0 +1,8 @@
+{
+  "type": "actuallyadditions:solid_fuel",
+  "burn_time": 20000,
+  "item": {
+    "tag": "forge:buckets/lava"
+  },
+  "total_energy": 400000
+}

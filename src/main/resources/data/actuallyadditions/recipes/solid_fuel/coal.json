@@ -1,0 +1,8 @@
+{
+  "type": "actuallyadditions:solid_fuel",
+  "burn_time": 1600,
+  "item": {
+    "tag": "minecraft:coals"
+  },
+  "total_energy": 32000
+}
