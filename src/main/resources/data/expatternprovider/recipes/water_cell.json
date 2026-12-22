@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "ABA",
+    "CCC"
+  ],
+  "key": {
+    "#": {
+      "item": "ae2:quartz_glass"
+    },
+    "A": {
+      "tag": "forge:buckets/water"
+    },
+    "B": {
+      "item": "ae2:cell_component_16k"
+    },
+    "C": {
+      "tag": "forge:gems/diamond"
+    }
+  },
+  "result": {
+    "item": "expatternprovider:infinity_cell",
+    "count": 1,
+    "nbt": "{record:{\"#c\":\"ae2:f\",id:\"minecraft:water\"}}"
+  }
+}

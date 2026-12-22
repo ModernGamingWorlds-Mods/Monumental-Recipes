@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DDD"
+  ],
+  "key": {
+    "#": {
+      "item": "ae2:quartz_glass"
+    },
+    "A": {
+      "item": "minecraft:lava_bucket"
+    },
+    "B": {
+      "tag": "forge:buckets/water"
+    },
+    "C": {
+      "item": "ae2:cell_component_16k"
+    },
+    "D": {
+      "tag": "forge:gems/diamond"
+    }
+  },
+  "result": {
+    "item": "expatternprovider:infinity_cell",
+    "count": 1,
+    "nbt": "{record:{\"#c\":\"ae2:i\",id:\"minecraft:cobblestone\"}}"
+  }
+}
