@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " # ",
+    "AAA",
+    "BBB"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:nether_stars"
+    },
+    "A": {
+      "item": "croptopia:dough"
+    },
+    "B": {
+      "item": "minecraft:sugar"
+    }
+  },
+  "result": {
+    "item": "croptopia:nether_star_cake",
+    "count": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "ABC",
+    " D "
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:beetroot"
+    },
+    "A": {
+      "tag": "forge:lettuce"
+    },
+    "B": {
+      "tag": "forge:cheeses"
+    },
+    "C": {
+      "tag": "forge:lemons"
+    },
+    "D": {
+      "tag": "forge:cooking_pots"
+    }
+  },
+  "result": {
+    "item": "croptopia:beetroot_salad",
+    "count": 1
+  }
+}
