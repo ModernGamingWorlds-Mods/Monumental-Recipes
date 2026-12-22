@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_sign",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    " A "
+  ],
+  "key": {
+    "#": {
+      "item": "mynethersdelight:powdery_planks"
+    },
+    "A": {
+      "tag": "forge:rods/wooden"
+    }
+  },
+  "result": {
+    "item": "mynethersdelight:powdery_sign",
+    "count": 3
+  }
+}

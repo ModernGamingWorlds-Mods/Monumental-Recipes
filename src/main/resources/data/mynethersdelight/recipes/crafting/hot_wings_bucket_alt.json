@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "mynethersdelight:hot_wings_bucket"
+    },
+    {
+      "tag": "forge:bowls"
+    },
+    {
+      "tag": "forge:bowls"
+    },
+    {
+      "tag": "forge:bowls"
+    }
+  ],
+  "result": {
+    "item": "mynethersdelight:hot_wings",
+    "count": 3
+  }
+}

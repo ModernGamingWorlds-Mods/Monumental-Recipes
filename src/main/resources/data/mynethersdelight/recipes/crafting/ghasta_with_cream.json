@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#AB",
+    "#C#"
+  ],
+  "key": {
+    "#": [
+      {
+        "item": "mynethersdelight:ghasta"
+      },
+      {
+        "item": "mynethersdelight:ghasmati"
+      }
+    ],
+    "A": {
+      "item": "minecraft:ghast_tear"
+    },
+    "B": {
+      "item": "minecraft:magma_cream"
+    },
+    "C": {
+      "tag": "forge:bowls"
+    }
+  },
+  "result": {
+    "item": "mynethersdelight:ghasta_with_cream",
+    "count": 1
+  }
+}

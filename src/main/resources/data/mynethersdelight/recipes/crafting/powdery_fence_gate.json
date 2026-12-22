@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_fence_gate",
+  "category": "redstone",
+  "pattern": [
+    "#A#",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:rods/wooden"
+    },
+    "A": {
+      "item": "mynethersdelight:powdery_planks"
+    }
+  },
+  "result": {
+    "item": "mynethersdelight:powdery_fence_gate",
+    "count": 1
+  }
+}

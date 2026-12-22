@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_fence",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "item": "mynethersdelight:powdery_planks"
+    },
+    "A": {
+      "tag": "forge:rods/wooden"
+    }
+  },
+  "result": {
+    "item": "mynethersdelight:powdery_fence",
+    "count": 3
+  }
+}

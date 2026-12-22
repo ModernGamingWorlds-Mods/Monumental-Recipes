@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "nether_trophy",
+  "category": "building",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#D#"
+  ],
+  "key": {
+    "#": {
+      "tag": "minecraft:planks"
+    },
+    "A": {
+      "item": "mynethersdelight:hoglin_hide"
+    },
+    "B": {
+      "item": "forge:bones"
+    },
+    "C": {
+      "item": "minecraft:bone_block"
+    },
+    "D": {
+      "tag": "forge:ingots/gold"
+    }
+  },
+  "result": {
+    "item": "mynethersdelight:hoglin_trophy",
+    "count": 1
+  }
+}

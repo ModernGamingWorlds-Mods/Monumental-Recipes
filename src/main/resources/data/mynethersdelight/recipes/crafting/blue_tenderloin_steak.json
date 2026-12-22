@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "blue_tenderloin_steak_group",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "mynethersdelight:cooked_hoglin_loin"
+    },
+    {
+      "item": "minecraft:warped_fungus"
+    },
+    [
+      {
+        "item": "minecraft:warped_fungus"
+      },
+      {
+        "item": "minecraft:warped_roots"
+      },
+      {
+        "item": "farmersdelight:straw"
+      }
+    ],
+    {
+      "tag": "forge:bowls"
+    }
+  ],
+  "result": {
+    "item": "mynethersdelight:blue_tenderloin_steak",
+    "count": 1
+  }
+}
