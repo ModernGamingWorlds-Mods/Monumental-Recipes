@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "ABA",
+    "CDC"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:flint"
+    },
+    "A": {
+      "tag": "forge:ingots/dark_steel"
+    },
+    "B": {
+      "item": "enderio:void_chassis"
+    },
+    "C": {
+      "tag": "forge:gears/iron"
+    },
+    "D": {
+      "tag": "monumental_recipes:pistons"
+    }
+  },
+  "result": {
+    "item": "enderio:sag_mill",
+    "count": 1
+  }
+}

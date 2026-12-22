@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DED"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:stone_bricks"
+    },
+    "A": {
+      "tag": "forge:furnaces"
+    },
+    "B": {
+      "tag": "forge:ingots/dark_steel"
+    },
+    "C": {
+      "item": "enderio:void_chassis"
+    },
+    "D": {
+      "tag": "forge:gears/iron"
+    },
+    "E": {
+      "tag": "monumental_recipes:pistons"
+    }
+  },
+  "result": {
+    "item": "enderio:stirling_generator",
+    "count": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "ABA",
+    "ACA"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/dark_steel"
+    },
+    "A": {
+      "tag": "forge:ingots/soularium"
+    },
+    "B": {
+      "tag": "monumental_recipes:pistons"
+    },
+    "C": {
+      "item": "minecraft:redstone_torch"
+    }
+  },
+  "result": {
+    "item": "enderio:extraction_speed_upgrade_3",
+    "count": 2
+  }
+}

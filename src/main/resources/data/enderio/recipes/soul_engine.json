@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#D#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/soularium"
+    },
+    "A": {
+      "tag": "enderio:fused_quartz"
+    },
+    "B": {
+      "tag": "forge:buckets/empty"
+    },
+    "C": {
+      "item": "enderio:ensouled_chassis"
+    },
+    "D": {
+      "item": "enderio:zombie_electrode"
+    }
+  },
+  "result": {
+    "item": "enderio:soul_engine",
+    "count": 1
+  }
+}

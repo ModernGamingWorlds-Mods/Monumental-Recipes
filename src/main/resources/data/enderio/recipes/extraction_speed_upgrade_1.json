@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "ABA",
+    "ACA"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/iron"
+    },
+    "A": {
+      "tag": "forge:ingots/redstone_alloy"
+    },
+    "B": {
+      "tag": "monumental_recipes:pistons"
+    },
+    "C": {
+      "item": "minecraft:redstone_torch"
+    }
+  },
+  "result": {
+    "item": "enderio:extraction_speed_upgrade_1",
+    "count": 2
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "ABA",
+    "CDC"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/dark_steel"
+    },
+    "A": {
+      "tag": "forge:furnaces"
+    },
+    "B": {
+      "item": "enderio:void_chassis"
+    },
+    "C": {
+      "tag": "forge:gears/iron"
+    },
+    "D": {
+      "item": "minecraft:cauldron"
+    }
+  },
+  "result": {
+    "item": "enderio:alloy_smelter",
+    "count": 1
+  }
+}

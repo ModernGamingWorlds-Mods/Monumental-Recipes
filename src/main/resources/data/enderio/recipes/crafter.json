@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "ABA",
+    "CDC"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:silicon"
+    },
+    "A": {
+      "tag": "forge:ingots/iron"
+    },
+    "B": {
+      "item": "enderio:void_chassis"
+    },
+    "C": {
+      "tag": "forge:gears/iron"
+    },
+    "D": {
+      "tag": "forge:workbenches"
+    }
+  },
+  "result": {
+    "item": "enderio:crafter",
+    "count": 1
+  }
+}

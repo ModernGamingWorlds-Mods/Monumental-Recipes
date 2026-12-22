@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "#A#",
+    " B#",
+    "  #"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/copper_alloy"
+    },
+    "A": {
+      "tag": "forge:ender_pearls"
+    },
+    "B": {
+      "tag": "minecraft:compasses"
+    }
+  },
+  "result": {
+    "item": "enderio:coordinate_selector",
+    "count": 1
+  }
+}

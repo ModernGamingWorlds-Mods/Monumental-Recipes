@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "#B#",
+    "CDC"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/copper_alloy"
+    },
+    "A": {
+      "tag": "enderio:clear_glass"
+    },
+    "B": {
+      "item": "enderio:void_chassis"
+    },
+    "C": {
+      "tag": "forge:gears/iron"
+    },
+    "D": {
+      "tag": "forge:buckets/empty"
+    }
+  },
+  "result": {
+    "item": "enderio:drain",
+    "count": 1
+  }
+}
