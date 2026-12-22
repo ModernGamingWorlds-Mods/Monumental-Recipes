@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "#B#",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:leather"
+    },
+    "A": {
+      "item": "minecraft:ender_pearl"
+    },
+    "B": {
+      "tag": "forge:books"
+    }
+  },
+  "result": {
+    "item": "easy_mob_farm:end_card_binder",
+    "count": 1
+  }
+}

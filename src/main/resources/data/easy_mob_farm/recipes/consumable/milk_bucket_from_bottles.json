@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "easy_mob_farm:milk_bottle"
+    },
+    {
+      "item": "easy_mob_farm:milk_bottle"
+    },
+    {
+      "item": "easy_mob_farm:milk_bottle"
+    },
+    {
+      "item": "easy_mob_farm:milk_bottle"
+    },
+    {
+      "tag": "forge:buckets/empty"
+    }
+  ],
+  "result": {
+    "item": "minecraft:milk_bucket",
+    "count": 1
+  }
+}

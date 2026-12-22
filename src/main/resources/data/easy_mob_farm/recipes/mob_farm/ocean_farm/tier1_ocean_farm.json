@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#AB",
+    "CDE",
+    "CFC"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:sea_lantern"
+    },
+    "A": {
+      "tag": "forge:buckets/water"
+    },
+    "B": {
+      "tag": "easy_mob_farm:sand"
+    },
+    "C": {
+      "item": "minecraft:kelp"
+    },
+    "D": {
+      "item": "easy_mob_farm:tier1_mob_farm_template"
+    },
+    "E": {
+      "item": "minecraft:seagrass"
+    },
+    "F": {
+      "tag": "easy_mob_farm:gravel"
+    }
+  },
+  "result": {
+    "item": "easy_mob_farm:ocean_farm",
+    "count": 1,
+    "nbt": "{TierLevel:1,CustomModelData:1}"
+  }
+}

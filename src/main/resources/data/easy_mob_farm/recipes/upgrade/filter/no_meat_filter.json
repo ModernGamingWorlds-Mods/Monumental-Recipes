@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#",
+    "A",
+    "B"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:porkchop"
+    },
+    "A": {
+      "tag": "monumental_recipes:hoppers"
+    },
+    "B": {
+      "item": "minecraft:beef"
+    }
+  },
+  "result": {
+    "item": "easy_mob_farm:no_meat_filter",
+    "count": 1
+  }
+}

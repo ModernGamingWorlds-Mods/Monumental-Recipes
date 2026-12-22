@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#AA",
+    "BCD",
+    "EFE"
+  ],
+  "key": {
+    "#": {
+      "tag": "easy_mob_farm:logs"
+    },
+    "A": {
+      "item": "minecraft:dead_bush"
+    },
+    "B": {
+      "item": "minecraft:blue_orchid"
+    },
+    "C": {
+      "item": "easy_mob_farm:tier3_mob_farm_template"
+    },
+    "D": {
+      "item": "minecraft:brown_mushroom"
+    },
+    "E": {
+      "item": "minecraft:dirt"
+    },
+    "F": {
+      "tag": "forge:buckets/water"
+    }
+  },
+  "result": {
+    "item": "easy_mob_farm:swamp_farm",
+    "count": 1,
+    "nbt": "{TierLevel:3,CustomModelData:3}"
+  }
+}
