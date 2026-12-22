@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#A#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "monumental_recipes:eyes"
+    },
+    "A": {
+      "item": "gobber2:gobber2_ring_end"
+    }
+  },
+  "result": {
+    "item": "gobber2:gobber2_ring_void",
+    "count": 1
+  }
+}

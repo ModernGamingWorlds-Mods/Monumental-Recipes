@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "ABA",
+    "#C#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:end_crystal"
+    },
+    "A": {
+      "tag": "forge:nether_stars"
+    },
+    "B": {
+      "item": "gobber2:gobber2_medallion_end"
+    },
+    "C": {
+      "item": "gobber2:gobber2_medallion_healing2"
+    }
+  },
+  "result": {
+    "item": "gobber2:gobber2_medallion_healing3",
+    "count": 1
+  }
+}

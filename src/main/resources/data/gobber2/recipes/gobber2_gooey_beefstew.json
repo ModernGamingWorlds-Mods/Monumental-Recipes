@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "ABC",
+    " D "
+  ],
+  "key": {
+    "#": {
+      "item": "gobber2:gobber2_gooey_beef"
+    },
+    "A": {
+      "item": "minecraft:carrot"
+    },
+    "B": {
+      "item": "gobber2:gobber2_goo"
+    },
+    "C": {
+      "item": "minecraft:potato"
+    },
+    "D": {
+      "tag": "forge:bowls"
+    }
+  },
+  "result": {
+    "item": "gobber2:gobber2_gooey_beefstew",
+    "count": 1
+  }
+}
