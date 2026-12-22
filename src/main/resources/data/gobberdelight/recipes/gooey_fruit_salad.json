@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "gobber2:gobber2_gooey_apple"
+    },
+    {
+      "item": "gobber2:gobber2_gooey_apple_nether"
+    },
+    {
+      "item": "gobberdelight:ender_gooey_apple"
+    },
+    {
+      "tag": "forge:bowls"
+    }
+  ],
+  "result": {
+    "item": "gobberdelight:gooey_fruit_salad",
+    "count": 1
+  }
+}
