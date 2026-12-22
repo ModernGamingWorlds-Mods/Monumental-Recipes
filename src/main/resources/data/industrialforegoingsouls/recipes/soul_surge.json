@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BAB",
+    "BCB"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:stone"
+    },
+    "A": {
+      "tag": "forge:plastic"
+    },
+    "B": {
+      "item": "minecraft:echo_shard"
+    },
+    "C": {
+      "tag": "monumental_recipes:pistons"
+    }
+  },
+  "result": {
+    "item": "industrialforegoingsouls:soul_surge",
+    "count": 1
+  }
+}
