@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "###",
+    "BAB"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:white_wool"
+    },
+    "A": {
+      "item": "minecraft:string"
+    },
+    "B": {
+      "tag": "forge:leather"
+    }
+  },
+  "result": {
+    "item": "camping:sheepbag",
+    "count": 1
+  }
+}
