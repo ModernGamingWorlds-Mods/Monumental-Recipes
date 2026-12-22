@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:string"
+    },
+    "A": {
+      "tag": "forge:leather"
+    }
+  },
+  "result": {
+    "item": "iceandfire:blindfold",
+    "count": 1
+  }
+}

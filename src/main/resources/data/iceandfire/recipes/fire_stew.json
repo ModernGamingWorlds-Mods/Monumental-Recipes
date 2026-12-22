@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "forge:bowls"
+    },
+    {
+      "item": "minecraft:blaze_rod"
+    },
+    {
+      "item": "iceandfire:fire_lily"
+    }
+  ],
+  "result": {
+    "item": "iceandfire:fire_stew",
+    "count": 1
+  }
+}
