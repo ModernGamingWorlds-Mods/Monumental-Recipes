@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modularrouters:augment_core"
+    },
+    {
+      "tag": "monumental_recipes:clocks"
+    }
+  ],
+  "result": {
+    "item": "modularrouters:filter_round_robin_augment",
+    "count": 1
+  }
+}

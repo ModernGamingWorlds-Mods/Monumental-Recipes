@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " # ",
+    "ABA"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:buckets/empty"
+    },
+    "A": {
+      "tag": "forge:glass"
+    },
+    "B": {
+      "item": "modularrouters:blank_upgrade"
+    }
+  },
+  "result": {
+    "item": "modularrouters:fluid_upgrade",
+    "count": 3
+  }
+}

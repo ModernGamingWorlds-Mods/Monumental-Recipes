@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "modularrouters:sender_module_2"
+    },
+    {
+      "item": "minecraft:end_stone"
+    },
+    {
+      "tag": "forge:chests/ender"
+    }
+  ],
+  "result": {
+    "item": "modularrouters:sender_module_3",
+    "count": 1
+  }
+}
