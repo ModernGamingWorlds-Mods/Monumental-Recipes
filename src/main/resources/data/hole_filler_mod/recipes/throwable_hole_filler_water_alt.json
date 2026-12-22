@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#",
+    "A",
+    "#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:buckets/water"
+    },
+    "A": {
+      "item": "hole_filler_mod:throwable_hole_filler"
+    }
+  },
+  "result": {
+    "item": "hole_filler_mod:throwable_hole_filler_water",
+    "count": 1
+  }
+}
