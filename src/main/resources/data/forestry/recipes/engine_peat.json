@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    " A ",
+    "BCB"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/copper"
+    },
+    "A": {
+      "tag": "forge:glass"
+    },
+    "B": {
+      "tag": "forge:gears/copper"
+    },
+    "C": {
+      "tag": "monumental_recipes:pistons"
+    }
+  },
+  "result": {
+    "item": "forestry:engine_peat",
+    "count": 1
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "#B#",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/iron"
+    },
+    "A": {
+      "tag": "forge:glass"
+    },
+    "B": {
+      "tag": "forge:furnaces"
+    }
+  },
+  "result": {
+    "item": "forestry:smelter",
+    "count": 1
+  }
+}

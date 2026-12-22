@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "ABA",
+    "CCC"
+  ],
+  "key": {
+    "#": {
+      "type": "forge:nbt",
+      "count": 1,
+      "item": "forestry:can",
+      "nbt": "{Damage:1,Fluid:{Amount:1000,FluidName:\"minecraft:milk\"}}"
+    },
+    "A": {
+      "item": "minecraft:sugar"
+    },
+    "B": {
+      "tag": "forge:eggs"
+    },
+    "C": {
+      "item": "minecraft:wheat"
+    }
+  },
+  "result": {
+    "item": "minecraft:cake",
+    "count": 1
+  }
+}

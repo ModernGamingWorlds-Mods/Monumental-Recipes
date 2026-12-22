@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "AAA",
+    "BBB"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:nether_stars"
+    },
+    "A": {
+      "item": "minecraft:paper"
+    },
+    "B": [
+      {
+        "tag": "forestry:drop_honey"
+      },
+      {
+        "tag": "forge:slimeballs"
+      }
+    ]
+  },
+  "result": {
+    "item": "forestry:stamp_100n",
+    "count": 9
+  }
+}

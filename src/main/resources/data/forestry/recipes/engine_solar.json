@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    " A ",
+    "BCB"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/tin"
+    },
+    "A": {
+      "tag": "forge:glass"
+    },
+    "B": {
+      "tag": "forge:gears/tin"
+    },
+    "C": {
+      "tag": "monumental_recipes:pistons"
+    }
+  },
+  "result": {
+    "item": "forestry:engine_solar",
+    "count": 1
+  }
+}

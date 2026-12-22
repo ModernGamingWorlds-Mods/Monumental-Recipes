@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    " A ",
+    "BCB"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/iron"
+    },
+    "A": {
+      "tag": "forge:glass"
+    },
+    "B": {
+      "tag": "forge:gears/iron"
+    },
+    "C": {
+      "tag": "monumental_recipes:pistons"
+    }
+  },
+  "result": {
+    "item": "forestry:engine_combustion",
+    "count": 1
+  }
+}

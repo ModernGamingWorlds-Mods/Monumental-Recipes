@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    " A ",
+    "BCD"
+  ],
+  "key": {
+    "#": {
+      "tag": "minecraft:planks"
+    },
+    "A": {
+      "tag": "forge:glass"
+    },
+    "B": {
+      "tag": "forge:gears/copper"
+    },
+    "C": {
+      "tag": "monumental_recipes:pistons"
+    },
+    "D": {
+      "tag": "monumental_recipes:clocks"
+    }
+  },
+  "result": {
+    "item": "forestry:engine_clockwork",
+    "count": 1
+  }
+}

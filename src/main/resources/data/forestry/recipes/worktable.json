@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#",
+    "A",
+    "B"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:books"
+    },
+    "A": {
+      "tag": "forge:workbenches"
+    },
+    "B": {
+      "tag": "forge:chests/wooden"
+    }
+  },
+  "result": {
+    "item": "forestry:worktable",
+    "count": 1
+  }
+}
