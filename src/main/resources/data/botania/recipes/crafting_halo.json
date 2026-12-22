@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " # ",
+    "ABA",
+    " A "
+  ],
+  "key": {
+    "#": {
+      "item": "botania:mana_pearl"
+    },
+    "A": {
+      "tag": "botania:manasteel_ingots"
+    },
+    "B": {
+      "tag": "forge:workbenches"
+    }
+  },
+  "result": {
+    "item": "botania:crafting_halo",
+    "count": 1
+  }
+}

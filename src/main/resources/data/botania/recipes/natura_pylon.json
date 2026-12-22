@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " # ",
+    "#A#",
+    " B "
+  ],
+  "key": {
+    "#": {
+      "tag": "botania:terrasteel_nuggets"
+    },
+    "A": {
+      "item": "botania:mana_pylon"
+    },
+    "B": {
+      "tag": "monumental_recipes:eyes"
+    }
+  },
+  "result": {
+    "item": "botania:natura_pylon",
+    "count": 1
+  }
+}

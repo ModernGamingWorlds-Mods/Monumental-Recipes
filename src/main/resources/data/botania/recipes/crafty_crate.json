@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "pattern": [
+    "#A#",
+    "# #",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "botania:dreamwood_planks"
+    },
+    "A": {
+      "tag": "forge:workbenches"
+    }
+  },
+  "result": {
+    "item": "botania:crafty_crate",
+    "count": 1
+  }
+}
