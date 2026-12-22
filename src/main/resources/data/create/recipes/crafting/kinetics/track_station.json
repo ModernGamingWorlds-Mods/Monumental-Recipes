@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "create:railway_casing"
+    },
+    {
+      "tag": "minecraft:compasses"
+    }
+  ],
+  "result": {
+    "item": "create:track_station",
+    "count": 2
+  }
+}
