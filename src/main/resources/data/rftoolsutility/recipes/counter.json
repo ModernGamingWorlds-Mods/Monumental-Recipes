@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DBD"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:nuggets/gold"
+    },
+    "A": {
+      "tag": "monumental_recipes:clocks"
+    },
+    "B": {
+      "item": "minecraft:redstone_torch"
+    },
+    "C": {
+      "item": "rftoolsbase:machine_base"
+    },
+    "D": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "rftoolsutility:counter",
+    "count": 1
+  }
+}

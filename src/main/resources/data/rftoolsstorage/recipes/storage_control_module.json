@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "ABA",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:workbenches"
+    },
+    "A": {
+      "item": "minecraft:redstone"
+    },
+    "B": {
+      "tag": "forge:ingots/iron"
+    }
+  },
+  "result": {
+    "item": "rftoolsstorage:storage_control_module",
+    "count": 1
+  }
+}

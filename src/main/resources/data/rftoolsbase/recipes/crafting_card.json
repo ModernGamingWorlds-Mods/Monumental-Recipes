@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A",
+    "B#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:paper"
+    },
+    "A": {
+      "tag": "forge:workbenches"
+    },
+    "B": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "rftoolsbase:crafting_card",
+    "count": 8
+  }
+}

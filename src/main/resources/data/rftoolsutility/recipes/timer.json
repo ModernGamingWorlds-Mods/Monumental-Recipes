@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#B#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:redstone"
+    },
+    "A": {
+      "tag": "monumental_recipes:clocks"
+    },
+    "B": {
+      "item": "minecraft:redstone_torch"
+    },
+    "C": {
+      "item": "rftoolsbase:machine_base"
+    }
+  },
+  "result": {
+    "item": "rftoolsutility:timer",
+    "count": 1
+  }
+}

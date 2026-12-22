@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#",
+    "A",
+    "B"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:workbenches"
+    },
+    "A": {
+      "item": "rftoolsbase:machine_frame"
+    },
+    "B": {
+      "tag": "forge:chests/wooden"
+    }
+  },
+  "result": {
+    "item": "rftoolscontrol:workbench",
+    "count": 1
+  }
+}
