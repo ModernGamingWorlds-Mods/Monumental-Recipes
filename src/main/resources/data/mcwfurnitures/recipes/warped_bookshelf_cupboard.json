@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "bookshelf_cupboard",
+  "pattern": [
+    "###",
+    "A#B",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:warped_stem"
+    },
+    "A": {
+      "item": "mcwfurnitures:cabinet_door"
+    },
+    "B": {
+      "tag": "forge:books"
+    }
+  },
+  "result": {
+    "item": "mcwfurnitures:warped_bookshelf_cupboard",
+    "count": 4
+  }
+}

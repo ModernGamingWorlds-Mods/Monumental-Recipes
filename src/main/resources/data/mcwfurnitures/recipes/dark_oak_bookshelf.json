@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "bookshelf",
+  "pattern": [
+    "###",
+    "AAA",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:dark_oak_log"
+    },
+    "A": {
+      "tag": "forge:books"
+    }
+  },
+  "result": {
+    "item": "mcwfurnitures:dark_oak_bookshelf",
+    "count": 4
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "lower_bookshelf_drawer",
+  "pattern": [
+    "###",
+    "#A#",
+    "#B#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:stripped_oak_log"
+    },
+    "A": {
+      "tag": "forge:books"
+    },
+    "B": {
+      "item": "mcwfurnitures:cabinet_drawer"
+    }
+  },
+  "result": {
+    "item": "mcwfurnitures:stripped_oak_lower_bookshelf_drawer",
+    "count": 4
+  }
+}

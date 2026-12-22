@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "bookshelf_drawer",
+  "pattern": [
+    "###",
+    "#A#",
+    "#B#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:mangrove_log"
+    },
+    "A": {
+      "item": "mcwfurnitures:cabinet_drawer"
+    },
+    "B": {
+      "tag": "forge:books"
+    }
+  },
+  "result": {
+    "item": "mcwfurnitures:mangrove_bookshelf_drawer",
+    "count": 4
+  }
+}
