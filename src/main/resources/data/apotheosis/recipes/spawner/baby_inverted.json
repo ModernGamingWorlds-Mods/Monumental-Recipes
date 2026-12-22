@@ -1,0 +1,22 @@
+{
+  "type": "apotheosis:spawner_modifier",
+  "conditions": [
+    {
+      "type": "apotheosis:module",
+      "module": "spawner"
+    }
+  ],
+  "mainhand": {
+    "item": "minecraft:turtle_egg"
+  },
+  "offhand": {
+    "tag": "forge:gems/quartz"
+  },
+  "consumes_offhand": false,
+  "stat_changes": [
+    {
+      "id": "baby",
+      "value": false
+    }
+  ]
+}
