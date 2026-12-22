@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "BBB",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:nuggets/iron"
+    },
+    "A": {
+      "tag": "monumental_recipes:hoppers"
+    },
+    "B": {
+      "tag": "forge:ingots/gold"
+    }
+  },
+  "result": {
+    "item": "essentials:basic_item_splitter",
+    "count": 1
+  }
+}
