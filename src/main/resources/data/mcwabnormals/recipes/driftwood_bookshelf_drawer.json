@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "bookshelf_drawers",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#A#",
+    "#B#"
+  ],
+  "key": {
+    "#": {
+      "item": "upgrade_aquatic:driftwood_log"
+    },
+    "A": {
+      "item": "mcwfurnitures:cabinet_drawer"
+    },
+    "B": {
+      "tag": "forge:books"
+    }
+  },
+  "result": {
+    "item": "mcwabnormals:driftwood_bookshelf_drawer",
+    "count": 4
+  }
+}

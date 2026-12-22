@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "bookshelves",
+  "category": "building",
+  "pattern": [
+    "###",
+    "AAA",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "upgrade_aquatic:river_log"
+    },
+    "A": {
+      "tag": "forge:books"
+    }
+  },
+  "result": {
+    "item": "mcwabnormals:river_bookshelf",
+    "count": 4
+  }
+}

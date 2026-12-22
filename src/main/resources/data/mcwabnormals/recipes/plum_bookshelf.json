@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "bookshelves",
+  "category": "building",
+  "pattern": [
+    "###",
+    "AAA",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "environmental:plum_log"
+    },
+    "A": {
+      "tag": "forge:books"
+    }
+  },
+  "result": {
+    "item": "mcwabnormals:plum_bookshelf",
+    "count": 4
+  }
+}

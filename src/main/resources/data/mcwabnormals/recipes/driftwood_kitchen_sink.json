@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "kitchen_sinks",
+  "category": "building",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "BCB"
+  ],
+  "key": {
+    "#": {
+      "item": "upgrade_aquatic:driftwood_slab"
+    },
+    "A": {
+      "item": "minecraft:cauldron"
+    },
+    "B": {
+      "item": "upgrade_aquatic:driftwood_log"
+    },
+    "C": {
+      "tag": "forge:buckets/water"
+    }
+  },
+  "result": {
+    "item": "mcwabnormals:driftwood_kitchen_sink",
+    "count": 1
+  }
+}
