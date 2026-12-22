@@ -1,0 +1,10 @@
+{
+  "type": "mysticalagriculture:soul_extraction",
+  "input": {
+    "tag": "forge:bones"
+  },
+  "output": {
+    "type": "mysticalagriculture:skeleton",
+    "souls": 0.5
+  }
+}

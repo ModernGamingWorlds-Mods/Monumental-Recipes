@@ -1,0 +1,10 @@
+{
+  "type": "mysticalagriculture:soul_extraction",
+  "input": {
+    "tag": "forge:slimeballs"
+  },
+  "output": {
+    "type": "mysticalagriculture:slime",
+    "souls": 0.5
+  }
+}
