@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "ABA",
+    "CDC"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plastic"
+    },
+    "A": {
+      "tag": "forge:buckets/water"
+    },
+    "B": {
+      "tag": "industrialforegoing:machine_frame/pity"
+    },
+    "C": {
+      "tag": "forge:gears/iron"
+    },
+    "D": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:fluid_placer",
+    "count": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#D#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:dusts/redstone"
+    },
+    "A": {
+      "item": "minecraft:ender_pearl"
+    },
+    "B": {
+      "tag": "monumental_recipes:hoppers"
+    },
+    "C": {
+      "tag": "industrialforegoing:machine_frame/pity"
+    },
+    "D": {
+      "item": "minecraft:dropper"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:world_transporter_type",
+    "count": 2
+  }
+}

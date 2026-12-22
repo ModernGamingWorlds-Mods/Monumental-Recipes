@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DED"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plastic"
+    },
+    "A": {
+      "tag": "forge:gears/diamond"
+    },
+    "B": {
+      "tag": "monumental_recipes:pistons"
+    },
+    "C": {
+      "tag": "industrialforegoing:machine_frame/simple"
+    },
+    "D": {
+      "tag": "forge:gears/gold"
+    },
+    "E": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:laser_drill",
+    "count": 1
+  }
+}

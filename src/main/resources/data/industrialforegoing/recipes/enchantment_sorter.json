@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCD",
+    "#E#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plastic"
+    },
+    "A": {
+      "item": "minecraft:ender_pearl"
+    },
+    "B": {
+      "tag": "forge:books"
+    },
+    "C": {
+      "tag": "industrialforegoing:machine_frame/advanced"
+    },
+    "D": {
+      "item": "minecraft:enchanted_book"
+    },
+    "E": {
+      "tag": "forge:gears/diamond"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:enchantment_sorter",
+    "count": 1
+  }
+}

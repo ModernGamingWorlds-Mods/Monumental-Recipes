@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DED"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plastic"
+    },
+    "A": {
+      "item": "minecraft:nether_bricks"
+    },
+    "B": {
+      "tag": "forge:books"
+    },
+    "C": {
+      "tag": "industrialforegoing:machine_frame/advanced"
+    },
+    "D": {
+      "tag": "forge:gems/diamond"
+    },
+    "E": {
+      "tag": "forge:gears/gold"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:enchantment_extractor",
+    "count": 1
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DED"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plastic"
+    },
+    "A": {
+      "item": "minecraft:fishing_rod"
+    },
+    "B": {
+      "tag": "forge:buckets/empty"
+    },
+    "C": {
+      "tag": "industrialforegoing:machine_frame/simple"
+    },
+    "D": {
+      "tag": "forge:gears/iron"
+    },
+    "E": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:marine_fisher",
+    "count": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "ABA",
+    "CDC"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plastic"
+    },
+    "A": {
+      "tag": "monumental_recipes:eyes"
+    },
+    "B": {
+      "item": "minecraft:ender_pearl"
+    },
+    "C": {
+      "tag": "forge:chests/wooden"
+    },
+    "D": {
+      "tag": "industrialforegoing:machine_frame/advanced"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:advanced_black_hole_unit",
+    "count": 1
+  }
+}

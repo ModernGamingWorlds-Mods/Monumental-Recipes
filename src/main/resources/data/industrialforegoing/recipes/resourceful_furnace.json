@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#D#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plastic"
+    },
+    "A": {
+      "tag": "forge:buckets/empty"
+    },
+    "B": {
+      "tag": "forge:furnaces"
+    },
+    "C": {
+      "tag": "industrialforegoing:machine_frame/pity"
+    },
+    "D": {
+      "tag": "forge:gears/gold"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:resourceful_furnace",
+    "count": 1
+  }
+}

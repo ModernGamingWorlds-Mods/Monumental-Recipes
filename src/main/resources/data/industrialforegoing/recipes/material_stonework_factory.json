@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCD",
+    "EFE"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plastic"
+    },
+    "A": {
+      "tag": "forge:workbenches"
+    },
+    "B": {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    "C": {
+      "tag": "industrialforegoing:machine_frame/advanced"
+    },
+    "D": {
+      "tag": "forge:furnaces"
+    },
+    "E": {
+      "tag": "forge:gears/gold"
+    },
+    "F": {
+      "item": "industrialforegoing:pink_slime"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:material_stonework_factory",
+    "count": 1
+  }
+}

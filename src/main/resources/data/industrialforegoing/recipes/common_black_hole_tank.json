@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "ABA",
+    "ACA"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/iron"
+    },
+    "A": {
+      "tag": "forge:buckets/empty"
+    },
+    "B": {
+      "tag": "forge:gears/iron"
+    },
+    "C": {
+      "tag": "industrialforegoing:machine_frame/pity"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:common_black_hole_tank",
+    "count": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DBD"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plastic"
+    },
+    "A": {
+      "tag": "forge:furnaces"
+    },
+    "B": {
+      "tag": "monumental_recipes:pistons"
+    },
+    "C": {
+      "tag": "industrialforegoing:machine_frame/pity"
+    },
+    "D": {
+      "tag": "forge:gears/gold"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:biofuel_generator",
+    "count": 1
+  }
+}

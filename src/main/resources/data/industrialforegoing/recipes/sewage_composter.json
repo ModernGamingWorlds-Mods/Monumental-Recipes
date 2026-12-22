@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DED"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plastic"
+    },
+    "A": {
+      "tag": "forge:furnaces"
+    },
+    "B": {
+      "tag": "monumental_recipes:pistons"
+    },
+    "C": {
+      "tag": "industrialforegoing:machine_frame/pity"
+    },
+    "D": {
+      "item": "minecraft:brick"
+    },
+    "E": {
+      "tag": "forge:gears/iron"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:sewage_composter",
+    "count": 1
+  }
+}

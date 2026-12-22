@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#D#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:dusts/redstone"
+    },
+    "A": {
+      "item": "minecraft:ender_pearl"
+    },
+    "B": {
+      "tag": "forge:ingots/gold"
+    },
+    "C": {
+      "tag": "industrialforegoing:machine_frame/pity"
+    },
+    "D": {
+      "tag": "monumental_recipes:pistons"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:item_transporter_type",
+    "count": 2
+  }
+}

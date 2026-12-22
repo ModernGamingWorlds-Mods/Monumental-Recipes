@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#A#",
+    "BCB"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    "A": {
+      "tag": "forge:nether_stars"
+    },
+    "B": {
+      "item": "minecraft:redstone"
+    },
+    "C": {
+      "tag": "industrialforegoing:machine_frame/supreme"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:mycelial_netherstar",
+    "count": 1
+  }
+}

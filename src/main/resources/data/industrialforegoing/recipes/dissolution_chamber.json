@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DED"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plastic"
+    },
+    "A": {
+      "tag": "forge:chests"
+    },
+    "B": {
+      "tag": "forge:buckets/empty"
+    },
+    "C": {
+      "tag": "industrialforegoing:machine_frame/pity"
+    },
+    "D": {
+      "tag": "forge:ingots/gold"
+    },
+    "E": {
+      "tag": "forge:gears/diamond"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:dissolution_chamber",
+    "count": 1
+  }
+}

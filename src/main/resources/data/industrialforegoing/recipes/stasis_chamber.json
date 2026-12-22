@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "ABA",
+    "CDC"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:soul_sand"
+    },
+    "A": {
+      "item": "minecraft:ghast_tear"
+    },
+    "B": {
+      "tag": "industrialforegoing:machine_frame/advanced"
+    },
+    "C": {
+      "tag": "forge:gears/gold"
+    },
+    "D": {
+      "tag": "monumental_recipes:pistons"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:stasis_chamber",
+    "count": 1
+  }
+}

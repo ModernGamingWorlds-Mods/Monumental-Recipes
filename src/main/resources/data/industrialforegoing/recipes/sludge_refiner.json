@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DED"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plastic"
+    },
+    "A": {
+      "tag": "forge:buckets/empty"
+    },
+    "B": {
+      "tag": "forge:furnaces"
+    },
+    "C": {
+      "tag": "industrialforegoing:machine_frame/pity"
+    },
+    "D": {
+      "tag": "forge:gears/iron"
+    },
+    "E": {
+      "tag": "forge:gears/gold"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:sludge_refiner",
+    "count": 1
+  }
+}

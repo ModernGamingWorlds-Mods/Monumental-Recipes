@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DDD"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plastic"
+    },
+    "A": {
+      "tag": "forge:nether_stars"
+    },
+    "B": {
+      "item": "minecraft:wither_skeleton_skull"
+    },
+    "C": {
+      "tag": "industrialforegoing:machine_frame/supreme"
+    },
+    "D": {
+      "item": "minecraft:soul_sand"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:wither_builder",
+    "count": 1
+  }
+}

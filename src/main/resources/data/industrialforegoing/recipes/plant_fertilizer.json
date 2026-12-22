@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DED"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plastic"
+    },
+    "A": {
+      "item": "minecraft:glass_bottle"
+    },
+    "B": {
+      "tag": "forge:leather"
+    },
+    "C": {
+      "tag": "industrialforegoing:machine_frame/simple"
+    },
+    "D": {
+      "tag": "forge:gears/iron"
+    },
+    "E": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:plant_fertilizer",
+    "count": 1
+  }
+}

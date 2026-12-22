@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "ABA",
+    "CDC"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plastic"
+    },
+    "A": {
+      "item": "minecraft:shears"
+    },
+    "B": {
+      "tag": "forge:buckets/empty"
+    },
+    "C": {
+      "tag": "forge:gears/gold"
+    },
+    "D": {
+      "tag": "industrialforegoing:machine_frame/pity"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:animal_rancher",
+    "count": 1
+  }
+}

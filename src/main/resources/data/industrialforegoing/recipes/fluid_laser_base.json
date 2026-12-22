@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DED"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:plastic"
+    },
+    "A": {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    "B": {
+      "tag": "forge:buckets/empty"
+    },
+    "C": {
+      "tag": "industrialforegoing:machine_frame/advanced"
+    },
+    "D": {
+      "tag": "forge:gears/diamond"
+    },
+    "E": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:fluid_laser_base",
+    "count": 1
+  }
+}

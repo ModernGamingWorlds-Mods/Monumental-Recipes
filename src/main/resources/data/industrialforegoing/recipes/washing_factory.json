@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "DED"
+  ],
+  "key": {
+    "#": {
+      "item": "industrialforegoing:pink_slime_ingot"
+    },
+    "A": {
+      "item": "industrialforegoing:meat_feeder"
+    },
+    "B": {
+      "tag": "forge:plastic"
+    },
+    "C": {
+      "tag": "industrialforegoing:machine_frame/advanced"
+    },
+    "D": {
+      "tag": "forge:gears/diamond"
+    },
+    "E": {
+      "tag": "forge:furnaces"
+    }
+  },
+  "result": {
+    "item": "industrialforegoing:washing_factory",
+    "count": 1
+  }
+}
