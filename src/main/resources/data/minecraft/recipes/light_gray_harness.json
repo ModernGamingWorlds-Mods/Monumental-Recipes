@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "harness",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "ABA"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:leather"
+    },
+    "A": {
+      "item": "minecraft:glass"
+    },
+    "B": {
+      "item": "minecraft:light_gray_wool"
+    }
+  },
+  "result": {
+    "item": "minecraft:light_gray_harness",
+    "count": 1
+  }
+}
