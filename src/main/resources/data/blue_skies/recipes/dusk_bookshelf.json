@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "bookshelves",
+  "category": "building",
+  "pattern": [
+    "###",
+    "AAA",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "blue_skies:dusk_planks"
+    },
+    "A": {
+      "tag": "forge:books"
+    }
+  },
+  "result": {
+    "item": "blue_skies:dusk_bookshelf",
+    "count": 1
+  }
+}
