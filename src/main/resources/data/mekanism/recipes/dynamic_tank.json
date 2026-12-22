@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "#A#",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:ingots/steel"
+    },
+    "A": {
+      "tag": "forge:buckets/empty"
+    }
+  },
+  "result": {
+    "item": "mekanism:dynamic_tank",
+    "count": 4
+  }
+}
