@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:painting"
+    },
+    {
+      "tag": "forge:workbenches"
+    }
+  ],
+  "result": {
+    "item": "create:crafting_blueprint",
+    "count": 1
+  }
+}
