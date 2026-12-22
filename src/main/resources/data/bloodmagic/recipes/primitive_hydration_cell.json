@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "#B#",
+    "#C#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:cobblestone"
+    },
+    "A": {
+      "item": "bloodmagic:blankslate"
+    },
+    "B": {
+      "tag": "forge:buckets/water"
+    },
+    "C": {
+      "type": "bloodmagic:bloodorb",
+      "orb_tier": 3
+    }
+  },
+  "result": {
+    "item": "bloodmagic:primitive_hydration_cell",
+    "count": 1
+  }
+}
