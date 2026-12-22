@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "ABA",
+    " C "
+  ],
+  "key": {
+    "#": {
+      "item": "naturesaura:token_euphoria"
+    },
+    "A": {
+      "item": "naturesaura:infused_brick"
+    },
+    "B": {
+      "tag": "monumental_recipes:clocks"
+    },
+    "C": {
+      "item": "naturesaura:token_terror"
+    }
+  },
+  "result": {
+    "item": "naturesaura:time_changer",
+    "count": 1
+  }
+}

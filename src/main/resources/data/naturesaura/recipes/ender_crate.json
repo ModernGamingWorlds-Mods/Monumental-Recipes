@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "BCB",
+    "#B#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:obsidian"
+    },
+    "A": {
+      "item": "minecraft:ender_eye"
+    },
+    "B": {
+      "type": "forge:nbt",
+      "item": "naturesaura:aura_bottle",
+      "nbt": {
+        "stored_type": "naturesaura:end"
+      }
+    },
+    "C": {
+      "tag": "forge:chests/ender"
+    }
+  },
+  "result": {
+    "item": "naturesaura:ender_crate",
+    "count": 1
+  }
+}

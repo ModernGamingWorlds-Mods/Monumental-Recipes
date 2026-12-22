@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "#B#",
+    "#C#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:cobblestone"
+    },
+    "A": {
+      "tag": "monumental_recipes:hoppers"
+    },
+    "B": {
+      "item": "minecraft:dispenser"
+    },
+    "C": {
+      "item": "naturesaura:infused_iron"
+    }
+  },
+  "result": {
+    "item": "naturesaura:placer",
+    "count": 1
+  }
+}

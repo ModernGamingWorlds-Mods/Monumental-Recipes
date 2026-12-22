@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#AB",
+    "CDC",
+    "BE#"
+  ],
+  "key": {
+    "#": {
+      "item": "naturesaura:infused_stone"
+    },
+    "A": {
+      "tag": "forge:feathers"
+    },
+    "B": {
+      "item": "naturesaura:tainted_gold"
+    },
+    "C": {
+      "item": "naturesaura:token_anger"
+    },
+    "D": {
+      "tag": "minecraft:compasses"
+    },
+    "E": {
+      "item": "minecraft:flint"
+    }
+  },
+  "result": {
+    "item": "naturesaura:projectile_generator",
+    "count": 1
+  }
+}

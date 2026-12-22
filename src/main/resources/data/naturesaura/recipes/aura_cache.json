@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "ABA",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "item": "naturesaura:infused_stone"
+    },
+    "A": {
+      "item": "naturesaura:infused_iron"
+    },
+    "B": {
+      "tag": "forge:buckets/empty"
+    }
+  },
+  "result": {
+    "item": "naturesaura:aura_cache",
+    "count": 1
+  }
+}

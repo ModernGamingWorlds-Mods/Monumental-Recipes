@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "ABA",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "type": "forge:nbt",
+      "item": "naturesaura:aura_bottle",
+      "nbt": {
+        "stored_type": "naturesaura:end"
+      }
+    },
+    "A": {
+      "item": "minecraft:chorus_fruit"
+    },
+    "B": {
+      "tag": "monumental_recipes:eyes"
+    }
+  },
+  "result": {
+    "item": "naturesaura:end_city_finder",
+    "count": 1
+  }
+}

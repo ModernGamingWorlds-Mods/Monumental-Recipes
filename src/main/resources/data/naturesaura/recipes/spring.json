@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "ABA",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:stone_bricks"
+    },
+    "A": {
+      "tag": "forge:buckets/water"
+    },
+    "B": {
+      "item": "naturesaura:token_euphoria"
+    }
+  },
+  "result": {
+    "item": "naturesaura:spring",
+    "count": 1
+  }
+}

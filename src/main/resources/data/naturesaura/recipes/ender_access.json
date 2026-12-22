@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "ABA",
+    " A "
+  ],
+  "key": {
+    "#": {
+      "tag": "monumental_recipes:eyes"
+    },
+    "A": {
+      "type": "forge:nbt",
+      "item": "naturesaura:aura_bottle",
+      "nbt": {
+        "stored_type": "naturesaura:end"
+      }
+    },
+    "B": {
+      "tag": "forge:chests/ender"
+    }
+  },
+  "result": {
+    "item": "naturesaura:ender_access",
+    "count": 1
+  }
+}

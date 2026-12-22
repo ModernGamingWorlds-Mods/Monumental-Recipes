@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#AB",
+    "CDC",
+    " A "
+  ],
+  "key": {
+    "#": {
+      "item": "naturesaura:token_grief"
+    },
+    "A": {
+      "tag": "forge:ingots/gold"
+    },
+    "B": {
+      "item": "naturesaura:token_joy"
+    },
+    "C": {
+      "item": "naturesaura:sky_ingot"
+    },
+    "D": {
+      "tag": "forge:bones"
+    }
+  },
+  "result": {
+    "item": "naturesaura:pet_reviver",
+    "count": 1
+  }
+}

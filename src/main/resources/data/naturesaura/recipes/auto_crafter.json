@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "#B#",
+    "#C#"
+  ],
+  "key": {
+    "#": {
+      "item": "naturesaura:ancient_planks"
+    },
+    "A": {
+      "item": "naturesaura:token_joy"
+    },
+    "B": {
+      "tag": "forge:workbenches"
+    },
+    "C": {
+      "item": "naturesaura:sky_ingot"
+    }
+  },
+  "result": {
+    "item": "naturesaura:auto_crafter",
+    "count": 1
+  }
+}
