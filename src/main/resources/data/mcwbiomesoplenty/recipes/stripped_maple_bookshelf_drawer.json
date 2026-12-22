@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "stripped_bookshelf_drawers",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#A#",
+    "#B#"
+  ],
+  "key": {
+    "#": {
+      "item": "biomesoplenty:stripped_maple_log"
+    },
+    "A": {
+      "item": "mcwfurnitures:cabinet_drawer"
+    },
+    "B": {
+      "tag": "forge:books"
+    }
+  },
+  "result": {
+    "item": "mcwbiomesoplenty:stripped_maple_bookshelf_drawer",
+    "count": 4
+  }
+}
