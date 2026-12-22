@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "stripped_bookshelves",
+  "category": "building",
+  "pattern": [
+    "###",
+    "AAA",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "biomeswevegone:stripped_rainbow_eucalyptus_log"
+    },
+    "A": {
+      "tag": "forge:books"
+    }
+  },
+  "result": {
+    "item": "mcwbyg:stripped_rainbow_eucalyptus_bookshelf",
+    "count": 4
+  }
+}

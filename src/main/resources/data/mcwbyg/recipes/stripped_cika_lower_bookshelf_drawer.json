@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "stripped_lower_bookshelf_drawers",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#A#",
+    "#B#"
+  ],
+  "key": {
+    "#": {
+      "item": "biomeswevegone:stripped_cika_log"
+    },
+    "A": {
+      "tag": "forge:books"
+    },
+    "B": {
+      "item": "mcwfurnitures:cabinet_drawer"
+    }
+  },
+  "result": {
+    "item": "mcwbyg:stripped_cika_lower_bookshelf_drawer",
+    "count": 4
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "lower_bookshelf_drawers",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#A#",
+    "#B#"
+  ],
+  "key": {
+    "#": {
+      "item": "biomeswevegone:pine_log"
+    },
+    "A": {
+      "tag": "forge:books"
+    },
+    "B": {
+      "item": "mcwfurnitures:cabinet_drawer"
+    }
+  },
+  "result": {
+    "item": "mcwbyg:pine_lower_bookshelf_drawer",
+    "count": 4
+  }
+}
