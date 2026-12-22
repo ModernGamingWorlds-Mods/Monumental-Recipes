@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "# #",
+    "ABA",
+    "ABA"
+  ],
+  "key": {
+    "#": {
+      "tag": "monumental_recipes:chains"
+    },
+    "A": {
+      "tag": "minecraft:logs"
+    },
+    "B": {
+      "item": "farmersdelight:canvas"
+    }
+  },
+  "result": {
+    "item": "farmersdelight:hanging_canvas_sign",
+    "count": 6
+  }
+}
