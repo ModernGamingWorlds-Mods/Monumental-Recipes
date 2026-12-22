@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "ABC",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:leather"
+    },
+    "A": {
+      "tag": "hexerei:tallow_meltable"
+    },
+    "B": {
+      "tag": "forge:books"
+    },
+    "C": {
+      "item": "hexerei:sage_seed"
+    }
+  },
+  "result": {
+    "item": "hexerei:book_of_shadows",
+    "count": 1
+  }
+}
