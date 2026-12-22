@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "bookshelf_drawers",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#A#",
+    "#B#"
+  ],
+  "key": {
+    "#": {
+      "item": "quark:azalea_log"
+    },
+    "A": {
+      "item": "mcwfurnitures:cabinet_drawer"
+    },
+    "B": {
+      "tag": "forge:books"
+    }
+  },
+  "result": {
+    "item": "mcwquark:azalea_bookshelf_drawer",
+    "count": 4
+  }
+}
