@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " # ",
+    "#A#",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "item": "forbidden_arcanus:obsidian_ingot"
+    },
+    "A": {
+      "tag": "forge:nether_stars"
+    }
+  },
+  "result": {
+    "item": "forbidden_arcanus:dark_nether_star",
+    "count": 1
+  }
+}

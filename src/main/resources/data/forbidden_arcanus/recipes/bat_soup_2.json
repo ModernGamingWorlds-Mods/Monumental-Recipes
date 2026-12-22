@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "bat_soup",
+  "ingredients": [
+    {
+      "item": "minecraft:red_mushroom"
+    },
+    {
+      "item": "minecraft:nether_wart"
+    },
+    {
+      "tag": "forge:bowls"
+    },
+    {
+      "item": "forbidden_arcanus:bat_wing"
+    }
+  ],
+  "result": {
+    "item": "forbidden_arcanus:bat_soup",
+    "count": 1
+  }
+}

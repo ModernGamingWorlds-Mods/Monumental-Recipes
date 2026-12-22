@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "#A#",
+    "BCB"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:string"
+    },
+    "A": {
+      "tag": "forge:nether_stars"
+    },
+    "B": {
+      "item": "forbidden_arcanus:deorum_ingot"
+    },
+    "C": {
+      "tag": "monumental_recipes:eyes"
+    }
+  },
+  "result": {
+    "item": "forbidden_arcanus:spectral_eye_amulet",
+    "count": 1
+  }
+}
