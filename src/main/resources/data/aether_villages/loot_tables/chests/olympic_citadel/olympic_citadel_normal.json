@@ -1,5 +1,6 @@
 {
   "type": "minecraft:chest",
+  "random_sequence": "minecraft:chests/village/village_armorer",
   "pools": [
     {
       "rolls": {
@@ -132,7 +133,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:glowstone",
+          "name": "mysticalagriculture:glowstone_essence",
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -149,6 +150,5 @@
         }
       ]
     }
-  ],
-  "random_sequence": "minecraft:chests/village/village_armorer"
+  ]
 }
