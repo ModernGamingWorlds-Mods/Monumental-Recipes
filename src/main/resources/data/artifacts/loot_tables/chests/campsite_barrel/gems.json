@@ -1,7 +1,14 @@
 {
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "artifacts"
+    }
+  ],
   "pools": [
     {
       "bonus_rolls": 0.0,
+      "rolls": 3.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -16,7 +23,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:amethyst_shard",
+          "name": "mysticalagriculture:amethyst_essence",
           "weight": 3
         },
         {
@@ -49,14 +56,7 @@
           ],
           "name": "mysticalagriculture:emerald_essence"
         }
-      ],
-      "rolls": 3.0
-    }
-  ],
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "artifacts"
+      ]
     }
   ]
 }
