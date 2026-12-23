@@ -1,5 +1,11 @@
 {
   "type": "minecraft:chest",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "betterstrongholds"
+    }
+  ],
   "pools": [
     {
       "rolls": {
@@ -275,7 +281,7 @@
               }
             }
           ],
-          "name": "minecraft:coal"
+          "name": "mysticalagriculture:coal_essence"
         },
         {
           "type": "minecraft:item",
@@ -293,12 +299,6 @@
           "name": "minecraft:charcoal"
         }
       ]
-    }
-  ],
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "betterstrongholds"
     }
   ]
 }

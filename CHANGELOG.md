@@ -201,3 +201,7 @@
 ## Version 1.0.52
 - (1.20.1) Recipe revamp pt1
 - Bumped version
+
+## Version 1.0.53
+- (1.20.1) Added Loot Table revamp
+- Bumped version
