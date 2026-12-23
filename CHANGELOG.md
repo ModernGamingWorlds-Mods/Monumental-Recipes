@@ -203,5 +203,5 @@
 - Bumped version
 
 ## Version 1.0.53
-- (1.20.1) Added Loot Table revamp pt1
+- (1.20.1) Added Loot Table revamp
 - Bumped version
