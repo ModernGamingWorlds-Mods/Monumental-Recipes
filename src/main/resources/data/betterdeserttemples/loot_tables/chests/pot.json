@@ -1,5 +1,11 @@
 {
   "type": "minecraft:chest",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "betterdeserttemples"
+    }
+  ],
   "pools": [
     {
       "rolls": {
@@ -87,7 +93,7 @@
               "add": false
             }
           ],
-          "name": "minecraft:wheat"
+          "name": "mysticalagriculture:nature_essence"
         },
         {
           "type": "minecraft:item",
@@ -122,12 +128,6 @@
           "name": "minecraft:melon_seeds"
         }
       ]
-    }
-  ],
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "betterdeserttemples"
     }
   ]
 }
