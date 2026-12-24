@@ -1,4 +1,10 @@
 {
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "dungeoncrawl"
+    }
+  ],
   "pools": [
     {
       "name": "guaranteed_coal",
@@ -146,24 +152,8 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_sword"
-        },
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:air",
-          "functions": [
-            {
-              "function": "dungeoncrawl:random_item",
-              "loot_level": 1
-            }
-          ]
         }
       ]
-    }
-  ],
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "dungeoncrawl"
     }
   ]
 }

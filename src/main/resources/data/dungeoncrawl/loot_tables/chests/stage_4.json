@@ -1,8 +1,21 @@
 {
   "type": "minecraft:chest",
+  "random_sequence": "dungeoncrawl:chests/stage_4",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "dungeoncrawl"
+    }
+  ],
   "pools": [
     {
       "bonus_rolls": 0.0,
+      "name": "stage four chest",
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 10.0,
+        "min": 7.0
+      },
       "entries": [
         {
           "type": "minecraft:item",
@@ -278,7 +291,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:spider_eye",
+          "name": "mysticalagriculture:spider_essence",
           "weight": 2
         },
         {
@@ -447,27 +460,6 @@
           "type": "minecraft:item",
           "functions": [
             {
-              "function": "dungeoncrawl:random_item",
-              "loot_level": 3
-            }
-          ],
-          "name": "minecraft:air",
-          "weight": 10
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "dungeoncrawl:material_blocks"
-            }
-          ],
-          "name": "minecraft:air",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
               "function": "dungeoncrawl:shield",
               "loot_level": 3
             }
@@ -475,20 +467,7 @@
           "name": "minecraft:shield",
           "weight": 6
         }
-      ],
-      "name": "stage four chest",
-      "rolls": {
-        "type": "minecraft:uniform",
-        "max": 10.0,
-        "min": 7.0
-      }
-    }
-  ],
-  "random_sequence": "dungeoncrawl:chests/stage_4",
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "dungeoncrawl"
+      ]
     }
   ]
 }

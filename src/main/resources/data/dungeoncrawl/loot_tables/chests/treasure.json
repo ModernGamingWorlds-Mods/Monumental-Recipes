@@ -1,8 +1,21 @@
 {
   "type": "minecraft:chest",
+  "random_sequence": "dungeoncrawl:chests/treasure",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "dungeoncrawl"
+    }
+  ],
   "pools": [
     {
       "bonus_rolls": 0.0,
+      "name": "treasure",
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 8.0,
+        "min": 7.0
+      },
       "entries": [
         {
           "type": "minecraft:item",
@@ -382,17 +395,6 @@
           "type": "minecraft:item",
           "functions": [
             {
-              "function": "dungeoncrawl:random_item",
-              "loot_level": 5
-            }
-          ],
-          "name": "minecraft:air",
-          "weight": 12
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
               "function": "dungeoncrawl:random_potion",
               "loot_level": 4
             }
@@ -400,20 +402,7 @@
           "name": "minecraft:potion",
           "weight": 5
         }
-      ],
-      "name": "treasure",
-      "rolls": {
-        "type": "minecraft:uniform",
-        "max": 8.0,
-        "min": 7.0
-      }
-    }
-  ],
-  "random_sequence": "dungeoncrawl:chests/treasure",
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "dungeoncrawl"
+      ]
     }
   ]
 }

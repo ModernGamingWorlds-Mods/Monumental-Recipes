@@ -1,8 +1,21 @@
 {
   "type": "minecraft:chest",
+  "random_sequence": "dungeoncrawl:chests/stage_3",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "dungeoncrawl"
+    }
+  ],
   "pools": [
     {
       "bonus_rolls": 0.0,
+      "name": "stage three chest",
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 9.0,
+        "min": 6.0
+      },
       "entries": [
         {
           "type": "minecraft:item",
@@ -450,27 +463,6 @@
           "type": "minecraft:item",
           "functions": [
             {
-              "function": "dungeoncrawl:random_item",
-              "loot_level": 2
-            }
-          ],
-          "name": "minecraft:air",
-          "weight": 10
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "dungeoncrawl:material_blocks"
-            }
-          ],
-          "name": "minecraft:air",
-          "weight": 4
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
               "function": "dungeoncrawl:shield",
               "loot_level": 2
             }
@@ -478,20 +470,7 @@
           "name": "minecraft:shield",
           "weight": 6
         }
-      ],
-      "name": "stage three chest",
-      "rolls": {
-        "type": "minecraft:uniform",
-        "max": 9.0,
-        "min": 6.0
-      }
-    }
-  ],
-  "random_sequence": "dungeoncrawl:chests/stage_3",
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "dungeoncrawl"
+      ]
     }
   ]
 }

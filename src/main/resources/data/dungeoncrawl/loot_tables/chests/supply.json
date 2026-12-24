@@ -1,29 +1,17 @@
 {
   "type": "minecraft:chest",
+  "random_sequence": "dungeoncrawl:chests/supply",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "dungeoncrawl"
+    }
+  ],
   "pools": [
     {
       "bonus_rolls": 0.0,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "dungeoncrawl:random_item",
-              "loot_level": 0
-            }
-          ],
-          "name": "minecraft:air"
-        }
-      ],
-      "name": "guaranteed items",
-      "rolls": {
-        "type": "minecraft:uniform",
-        "max": 6.0,
-        "min": 3.0
-      }
-    },
-    {
-      "bonus_rolls": 0.0,
+      "name": "guaranteed potions",
+      "rolls": 1.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -35,12 +23,12 @@
           ],
           "name": "minecraft:potion"
         }
-      ],
-      "name": "guaranteed potions",
-      "rolls": 1.0
+      ]
     },
     {
       "bonus_rolls": 0.0,
+      "name": "guaranteed torches",
+      "rolls": 1.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -57,12 +45,16 @@
           ],
           "name": "minecraft:torch"
         }
-      ],
-      "name": "guaranteed torches",
-      "rolls": 1.0
+      ]
     },
     {
       "bonus_rolls": 0.0,
+      "name": "supply",
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 10.0,
+        "min": 8.0
+      },
       "entries": [
         {
           "type": "minecraft:item",
@@ -500,17 +492,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:spider_eye"
-        },
-        {
-          "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "dungeoncrawl:material_blocks"
-            }
-          ],
-          "name": "minecraft:air",
-          "weight": 5
+          "name": "mysticalagriculture:spider_essence"
         },
         {
           "type": "minecraft:item",
@@ -524,20 +506,7 @@
           "name": "minecraft:book",
           "weight": 5
         }
-      ],
-      "name": "supply",
-      "rolls": {
-        "type": "minecraft:uniform",
-        "max": 10.0,
-        "min": 8.0
-      }
-    }
-  ],
-  "random_sequence": "dungeoncrawl:chests/supply",
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "dungeoncrawl"
+      ]
     }
   ]
 }
