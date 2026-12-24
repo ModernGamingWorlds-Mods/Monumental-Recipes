@@ -1,0 +1,77 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "deeperdarker:chests/crystallized_amber",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:gold_essence",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "deeperdarker:sculk_bone",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "deeperdarker:soul_dust",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:iron_essence",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:nether_quartz_essence",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:amethyst_essence",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:diamond_essence",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_boots",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "function": "minecraft:enchant_with_levels",
+              "levels": {
+                "type": "minecraft:uniform",
+                "max": 30.0,
+                "min": 20.0
+              },
+              "treasure": true
+            }
+          ],
+          "name": "minecraft:iron_boots",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:emerald_essence",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_axe"
+        }
+      ]
+    }
+  ]
+}
