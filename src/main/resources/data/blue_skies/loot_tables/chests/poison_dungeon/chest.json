@@ -1,5 +1,12 @@
 {
   "type": "minecraft:chest",
+  "random_sequence": "blue_skies:chests/poison_dungeon/chest",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "blue_skies"
+    }
+  ],
   "pools": [
     {
       "bonus_rolls": 0.0,
@@ -9,6 +16,11 @@
           "condition": "minecraft:random_chance"
         }
       ],
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 7.0,
+        "min": 5.0
+      },
       "entries": [
         {
           "type": "minecraft:item",
@@ -23,7 +35,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:string"
+          "name": "mysticalagriculture:spider_essence"
         },
         {
           "type": "minecraft:item",
@@ -85,12 +97,7 @@
           ],
           "name": "blue_skies:crescent_fruit"
         }
-      ],
-      "rolls": {
-        "type": "minecraft:uniform",
-        "max": 7.0,
-        "min": 5.0
-      }
+      ]
     },
     {
       "bonus_rolls": 0.0,
@@ -100,6 +107,11 @@
           "condition": "minecraft:random_chance"
         }
       ],
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 4.0,
+        "min": 2.0
+      },
       "entries": [
         {
           "type": "minecraft:item",
@@ -114,7 +126,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:spider_eye"
+          "name": "mysticalagriculture:spider_essence"
         },
         {
           "type": "minecraft:item",
@@ -161,12 +173,7 @@
           ],
           "name": "blue_skies:aquite"
         }
-      ],
-      "rolls": {
-        "type": "minecraft:uniform",
-        "max": 4.0,
-        "min": 2.0
-      }
+      ]
     },
     {
       "bonus_rolls": 0.0,
@@ -176,6 +183,11 @@
           "condition": "minecraft:random_chance"
         }
       ],
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 2.0,
+        "min": 1.0
+      },
       "entries": [
         {
           "type": "minecraft:item",
@@ -244,12 +256,7 @@
           ],
           "name": "minecraft:book"
         }
-      ],
-      "rolls": {
-        "type": "minecraft:uniform",
-        "max": 2.0,
-        "min": 1.0
-      }
+      ]
     },
     {
       "bonus_rolls": 0.0,
@@ -259,6 +266,7 @@
           "condition": "minecraft:random_chance"
         }
       ],
+      "rolls": 1.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -297,15 +305,7 @@
           "type": "minecraft:item",
           "name": "blue_skies:charoite"
         }
-      ],
-      "rolls": 1.0
-    }
-  ],
-  "random_sequence": "blue_skies:chests/poison_dungeon/chest",
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "blue_skies"
+      ]
     }
   ]
 }

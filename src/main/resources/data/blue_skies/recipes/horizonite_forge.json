@@ -1,24 +1,24 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "building",
+  "pattern": [
+    "###",
+    "#A#",
+    "BBB"
+  ],
   "key": {
-    "C": {
-      "item": "blue_skies:lunar_cobblestone"
+    "#": {
+      "item": "blue_skies:horizonite_ingot"
     },
-    "F": {
+    "A": {
       "tag": "forge:furnaces"
     },
-    "H": {
-      "item": "blue_skies:horizonite_ingot"
+    "B": {
+      "item": "blue_skies:lunar_cobblestone"
     }
   },
-  "pattern": [
-    "HHH",
-    "HFH",
-    "CCC"
-  ],
   "result": {
-    "item": "blue_skies:horizonite_forge"
-  },
-  "show_notification": true
+    "item": "blue_skies:horizonite_forge",
+    "count": 1
+  }
 }
