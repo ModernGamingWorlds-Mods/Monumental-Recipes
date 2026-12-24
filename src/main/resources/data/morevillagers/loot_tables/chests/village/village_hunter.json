@@ -1,5 +1,11 @@
 {
   "type": "minecraft:chest",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "morevillagers"
+    }
+  ],
   "pools": [
     {
       "rolls": {
@@ -28,7 +34,7 @@
         {
           "type": "minecraft:item",
           "weight": 6,
-          "name": "minecraft:spider_eye",
+          "name": "mysticalagriculture:spider_essence",
           "functions": [
             {
               "function": "minecraft:set_count",
@@ -82,12 +88,6 @@
           ]
         }
       ]
-    }
-  ],
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "morevillagers"
     }
   ]
 }
