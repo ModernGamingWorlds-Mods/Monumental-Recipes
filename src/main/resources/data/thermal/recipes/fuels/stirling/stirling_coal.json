@@ -1,0 +1,7 @@
+{
+  "type": "thermal:stirling_fuel",
+  "ingredient": {
+    "tag": "minecraft:coals"
+  },
+  "energy": 24000
+}

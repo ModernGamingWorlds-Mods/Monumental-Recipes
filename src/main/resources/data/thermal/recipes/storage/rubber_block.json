@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": {
+      "item": "thermal:rubber"
+    }
+  },
+  "result": {
+    "item": "thermal:rubber_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#A#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:sawdust"
+    },
+    "A": {
+      "tag": "forge:sawdust"
+    }
+  },
+  "result": {
+    "item": "thermal:sawdust_block",
+    "count": 1
+  }
+}
