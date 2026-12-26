@@ -1,24 +1,24 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
+  "pattern": [
+    " # ",
+    "#A#",
+    "#B#"
+  ],
   "key": {
-    "E": {
-      "tag": "forge:gems/emerald"
-    },
-    "I": {
+    "#": {
       "tag": "forge:ingots/iron"
     },
-    "Y": {
+    "A": {
       "tag": "monumental_recipes:eyes"
+    },
+    "B": {
+      "tag": "forge:gems/emerald"
     }
   },
-  "pattern": [
-    " I ",
-    "IYI",
-    "IEI"
-  ],
   "result": {
-    "item": "botania:itemfinder"
-  },
-  "show_notification": true
+    "item": "botania:itemfinder",
+    "count": 1
+  }
 }

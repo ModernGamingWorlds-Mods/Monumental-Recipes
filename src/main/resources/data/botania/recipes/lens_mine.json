@@ -1,27 +1,27 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
+  "pattern": [
+    " # ",
+    "ABA",
+    " C "
+  ],
   "key": {
+    "#": {
+      "tag": "monumental_recipes:pistons"
+    },
     "A": {
       "tag": "forge:gems/lapis"
     },
-    "L": {
+    "B": {
       "item": "botania:lens_normal"
     },
-    "P": {
-      "tag": "monumental_recipes:pistons"
-    },
-    "R": {
+    "C": {
       "tag": "forge:dusts/redstone"
     }
   },
-  "pattern": [
-    " P ",
-    "ALA",
-    " R "
-  ],
   "result": {
-    "item": "botania:lens_mine"
-  },
-  "show_notification": true
+    "item": "botania:lens_mine",
+    "count": 1
+  }
 }

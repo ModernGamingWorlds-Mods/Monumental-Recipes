@@ -1,24 +1,24 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
+  "pattern": [
+    "#A#",
+    "#B#",
+    " # "
+  ],
   "key": {
-    "E": {
+    "#": {
       "tag": "botania:elementium_ingots"
     },
-    "G": {
+    "A": {
       "item": "botania:elf_glass"
     },
-    "S": {
+    "B": {
       "tag": "forge:slimeballs"
     }
   },
-  "pattern": [
-    "EGE",
-    "ESE",
-    " E "
-  ],
   "result": {
-    "item": "botania:slime_bottle"
-  },
-  "show_notification": true
+    "item": "botania:slime_bottle",
+    "count": 1
+  }
 }

@@ -1,24 +1,24 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "misc",
+  "pattern": [
+    "###",
+    "ABA",
+    "###"
+  ],
   "key": {
-    "B": {
-      "tag": "forge:buckets/empty"
+    "#": {
+      "item": "botania:livingrock"
     },
-    "I": {
+    "A": {
       "tag": "botania:manasteel_ingots"
     },
-    "S": {
-      "item": "botania:livingrock"
+    "B": {
+      "tag": "forge:buckets/empty"
     }
   },
-  "pattern": [
-    "SSS",
-    "IBI",
-    "SSS"
-  ],
   "result": {
-    "item": "botania:pump"
-  },
-  "show_notification": true
+    "item": "botania:pump",
+    "count": 1
+  }
 }
