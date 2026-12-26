@@ -1,5 +1,11 @@
 {
   "type": "minecraft:chest",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "betterwitchhuts"
+    }
+  ],
   "pools": [
     {
       "rolls": {
@@ -111,7 +117,7 @@
               }
             }
           ],
-          "name": "minecraft:spider_eye"
+          "name": "mysticalagriculture:spider_essence"
         },
         {
           "type": "minecraft:item",
@@ -215,12 +221,6 @@
           "name": "minecraft:splash_potion"
         }
       ]
-    }
-  ],
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "betterwitchhuts"
     }
   ]
 }
