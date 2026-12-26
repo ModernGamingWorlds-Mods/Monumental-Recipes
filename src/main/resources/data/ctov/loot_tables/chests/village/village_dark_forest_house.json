@@ -1,5 +1,11 @@
 {
   "type": "minecraft:chest",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "ctov"
+    }
+  ],
   "pools": [
     {
       "rolls": {
@@ -87,7 +93,7 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:feather"
+          "name": "mysticalagriculture:chicken_essence"
         },
         {
           "type": "minecraft:item",
@@ -122,12 +128,6 @@
           ]
         }
       ]
-    }
-  ],
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "ctov"
     }
   ]
 }
