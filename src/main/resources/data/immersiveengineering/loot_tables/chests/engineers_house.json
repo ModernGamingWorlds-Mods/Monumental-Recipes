@@ -1,8 +1,16 @@
 {
   "type": "minecraft:empty",
+  "random_sequence": "immersiveengineering:chests/engineers_house",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ],
   "pools": [
     {
       "bonus_rolls": 0,
+      "rolls": 4,
       "entries": [
         {
           "type": "minecraft:item",
@@ -177,7 +185,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "alltheores:aluminum_ingot",
+          "name": "mysticalagriculture:aluminum_essence",
           "weight": 10
         },
         {
@@ -288,15 +296,7 @@
           "name": "immersiveengineering:blueprint",
           "weight": 4
         }
-      ],
-      "rolls": 4
-    }
-  ],
-  "random_sequence": "immersiveengineering:chests/engineers_house",
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "immersiveengineering"
+      ]
     }
   ]
 }
