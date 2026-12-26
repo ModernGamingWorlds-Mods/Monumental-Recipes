@@ -1,0 +1,25 @@
+{
+  "random_sequence": "minecolonies:recipes/string/soul_sand",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "rolls": 1.0,
+      "entries": [
+        {
+          "type": "minecraft:empty",
+          "weight": 90
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:nether_wart",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "mysticalagriculture:nether_quartz_essence",
+          "weight": 5
+        }
+      ]
+    }
+  ]
+}
