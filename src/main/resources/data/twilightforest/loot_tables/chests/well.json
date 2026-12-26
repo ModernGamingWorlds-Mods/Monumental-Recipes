@@ -1,8 +1,16 @@
 {
   "type": "minecraft:chest",
+  "random_sequence": "twilightforest:chests/well",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
   "pools": [
     {
       "bonus_rolls": 0.0,
+      "rolls": 4.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -72,11 +80,11 @@
           "type": "minecraft:empty",
           "weight": 25
         }
-      ],
-      "rolls": 4.0
+      ]
     },
     {
       "bonus_rolls": 0.0,
+      "rolls": 2.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -125,7 +133,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:ink_sac"
+          "name": "mysticalagriculture:squid_essence"
         },
         {
           "type": "minecraft:item",
@@ -184,11 +192,11 @@
           ],
           "name": "mysticalagriculture:copper_essence"
         }
-      ],
-      "rolls": 2.0
+      ]
     },
     {
       "bonus_rolls": 0.0,
+      "rolls": 1.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -221,15 +229,7 @@
           ],
           "name": "minecraft:experience_bottle"
         }
-      ],
-      "rolls": 1.0
-    }
-  ],
-  "random_sequence": "twilightforest:chests/well",
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "twilightforest"
+      ]
     }
   ]
 }

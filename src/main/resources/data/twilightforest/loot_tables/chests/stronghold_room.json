@@ -1,8 +1,16 @@
 {
   "type": "minecraft:chest",
+  "random_sequence": "twilightforest:chests/stronghold_room",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
   "pools": [
     {
       "bonus_rolls": 0.0,
+      "rolls": 4.0,
       "entries": [
         {
           "type": "minecraft:loot_table",
@@ -75,7 +83,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "twilightforest:ironwood_ingot",
+          "name": "mysticalagriculture:ironwood_essence",
           "weight": 75
         },
         {
@@ -94,11 +102,11 @@
           "name": "twilightforest:firefly",
           "weight": 75
         }
-      ],
-      "rolls": 4.0
+      ]
     },
     {
       "bonus_rolls": 0.0,
+      "rolls": 2.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -113,7 +121,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "twilightforest:steeleaf_ingot"
+          "name": "mysticalagriculture:steeleaf_essence"
         },
         {
           "type": "minecraft:item",
@@ -147,11 +155,11 @@
           "type": "minecraft:item",
           "name": "twilightforest:ironwood_sword"
         }
-      ],
-      "rolls": 2.0
+      ]
     },
     {
       "bonus_rolls": 0.0,
+      "rolls": 1.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -224,15 +232,7 @@
           "type": "minecraft:item",
           "name": "twilightforest:maze_map_focus"
         }
-      ],
-      "rolls": 1.0
-    }
-  ],
-  "random_sequence": "twilightforest:chests/stronghold_room",
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "twilightforest"
+      ]
     }
   ]
 }

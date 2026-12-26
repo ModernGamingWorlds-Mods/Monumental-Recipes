@@ -1,8 +1,16 @@
 {
   "type": "minecraft:chest",
+  "random_sequence": "twilightforest:chests/tower_room",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
   "pools": [
     {
       "bonus_rolls": 0.0,
+      "rolls": 4.0,
       "entries": [
         {
           "type": "minecraft:loot_table",
@@ -65,7 +73,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:spider_eye",
+          "name": "mysticalagriculture:spider_essence",
           "weight": 75
         },
         {
@@ -142,11 +150,11 @@
           "name": "minecraft:paper",
           "weight": 75
         }
-      ],
-      "rolls": 4.0
+      ]
     },
     {
       "bonus_rolls": 0.0,
+      "rolls": 2.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -210,11 +218,11 @@
           ],
           "name": "minecraft:potion"
         }
-      ],
-      "rolls": 2.0
+      ]
     },
     {
       "bonus_rolls": 0.0,
+      "rolls": 1.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -346,15 +354,7 @@
           "name": "mysticalagriculture:obsidian_essence",
           "weight": 25
         }
-      ],
-      "rolls": 1.0
-    }
-  ],
-  "random_sequence": "twilightforest:chests/tower_room",
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "twilightforest"
+      ]
     }
   ]
 }

@@ -1,8 +1,16 @@
 {
   "type": "minecraft:chest",
+  "random_sequence": "twilightforest:chests/stronghold_cache",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
   "pools": [
     {
       "bonus_rolls": 0.0,
+      "rolls": 4.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -87,11 +95,11 @@
           ],
           "name": "mysticalagriculture:iron_essence"
         }
-      ],
-      "rolls": 4.0
+      ]
     },
     {
       "bonus_rolls": 0.0,
+      "rolls": 2.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -125,7 +133,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "twilightforest:ironwood_ingot"
+          "name": "mysticalagriculture:ironwood_essence"
         },
         {
           "type": "minecraft:item",
@@ -161,11 +169,11 @@
           ],
           "name": "twilightforest:armor_shard"
         }
-      ],
-      "rolls": 2.0
+      ]
     },
     {
       "bonus_rolls": 0.0,
+      "rolls": 1.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -180,7 +188,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "twilightforest:knightmetal_ingot",
+          "name": "mysticalagriculture:knightmetal_essence",
           "weight": 75
         },
         {
@@ -342,15 +350,7 @@
           "name": "minecraft:enchanted_book",
           "weight": 25
         }
-      ],
-      "rolls": 1.0
-    }
-  ],
-  "random_sequence": "twilightforest:chests/stronghold_cache",
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "twilightforest"
+      ]
     }
   ]
 }

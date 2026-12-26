@@ -1,8 +1,16 @@
 {
   "type": "minecraft:chest",
+  "random_sequence": "twilightforest:chests/hill_3",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
   "pools": [
     {
       "bonus_rolls": 0.0,
+      "rolls": 4.0,
       "entries": [
         {
           "type": "minecraft:loot_table",
@@ -73,11 +81,11 @@
           "name": "twilightforest:torchberries",
           "weight": 75
         }
-      ],
-      "rolls": 4.0
+      ]
     },
     {
       "bonus_rolls": 0.0,
+      "rolls": 2.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -137,7 +145,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "twilightforest:steeleaf_ingot"
+          "name": "mysticalagriculture:steeleaf_essence"
         },
         {
           "type": "minecraft:item",
@@ -147,11 +155,11 @@
           "type": "minecraft:item",
           "name": "twilightforest:ore_magnet"
         }
-      ],
-      "rolls": 2.0
+      ]
     },
     {
       "bonus_rolls": 0.0,
+      "rolls": 1.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -230,15 +238,7 @@
           "name": "twilightforest:music_disc_maker",
           "weight": 20
         }
-      ],
-      "rolls": 1.0
-    }
-  ],
-  "random_sequence": "twilightforest:chests/hill_3",
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "twilightforest"
+      ]
     }
   ]
 }

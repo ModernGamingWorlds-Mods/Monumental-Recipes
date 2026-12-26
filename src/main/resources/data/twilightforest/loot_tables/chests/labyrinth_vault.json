@@ -1,8 +1,16 @@
 {
   "type": "minecraft:chest",
+  "random_sequence": "twilightforest:chests/labyrinth_vault",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ],
   "pools": [
     {
       "bonus_rolls": 0.0,
+      "rolls": 4.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -47,7 +55,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "twilightforest:ironwood_ingot"
+          "name": "mysticalagriculture:ironwood_essence"
         },
         {
           "type": "minecraft:item",
@@ -94,11 +102,11 @@
           ],
           "name": "minecraft:potion"
         }
-      ],
-      "rolls": 4.0
+      ]
     },
     {
       "bonus_rolls": 0.0,
+      "rolls": 2.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -153,7 +161,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "twilightforest:steeleaf_ingot"
+          "name": "mysticalagriculture:steeleaf_essence"
         },
         {
           "type": "minecraft:item",
@@ -234,11 +242,11 @@
           ],
           "name": "twilightforest:steeleaf_helmet"
         }
-      ],
-      "rolls": 2.0
+      ]
     },
     {
       "bonus_rolls": 0.0,
+      "rolls": 1.0,
       "entries": [
         {
           "type": "minecraft:item",
@@ -294,15 +302,7 @@
           ],
           "name": "twilightforest:steeleaf_sword"
         }
-      ],
-      "rolls": 1.0
-    }
-  ],
-  "random_sequence": "twilightforest:chests/labyrinth_vault",
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "twilightforest"
+      ]
     }
   ]
 }
