@@ -1,8 +1,21 @@
 {
   "type": "minecraft:chest",
+  "random_sequence": "dungeoncrawl:chests/food",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "dungeoncrawl"
+    }
+  ],
   "pools": [
     {
       "bonus_rolls": 0.0,
+      "name": "food",
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 11.0,
+        "min": 9.0
+      },
       "entries": [
         {
           "type": "minecraft:item",
@@ -262,7 +275,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:spider_eye",
+          "name": "mysticalagriculture:spider_essence",
           "weight": 8
         },
         {
@@ -369,7 +382,7 @@
               "function": "minecraft:set_count"
             }
           ],
-          "name": "minecraft:mutton",
+          "name": "mysticalagriculture:sheep_essence",
           "weight": 2
         },
         {
@@ -423,20 +436,7 @@
           "name": "minecraft:suspicious_stew",
           "weight": 6
         }
-      ],
-      "name": "food",
-      "rolls": {
-        "type": "minecraft:uniform",
-        "max": 11.0,
-        "min": 9.0
-      }
-    }
-  ],
-  "random_sequence": "dungeoncrawl:chests/food",
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "dungeoncrawl"
+      ]
     }
   ]
 }
