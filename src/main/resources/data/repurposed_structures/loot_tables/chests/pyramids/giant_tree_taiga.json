@@ -1,6 +1,12 @@
 {
   "type": "minecraft:chest",
   "random_sequence": "repurposed_structures:chests",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "repurposed_structures"
+    }
+  ],
   "pools": [
     {
       "rolls": {
@@ -97,7 +103,7 @@
               }
             }
           ],
-          "name": "minecraft:spider_eye"
+          "name": "mysticalagriculture:spider_essence"
         },
         {
           "type": "minecraft:item",
@@ -311,12 +317,6 @@
           ]
         }
       ]
-    }
-  ],
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "repurposed_structures"
     }
   ]
 }

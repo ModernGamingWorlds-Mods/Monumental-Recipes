@@ -1,6 +1,12 @@
 {
   "type": "minecraft:chest",
   "random_sequence": "repurposed_structures:chests",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "repurposed_structures"
+    }
+  ],
   "pools": [
     {
       "rolls": {
@@ -35,7 +41,7 @@
           "weight": 6
         },
         {
-          "name": "minecraft:rotten_flesh",
+          "name": "mysticalagriculture:zombie_essence",
           "type": "minecraft:item",
           "weight": 7,
           "functions": [
@@ -337,12 +343,6 @@
           ]
         }
       ]
-    }
-  ],
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "repurposed_structures"
     }
   ]
 }

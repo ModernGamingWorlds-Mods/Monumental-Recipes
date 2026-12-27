@@ -1,6 +1,12 @@
 {
   "type": "minecraft:chest",
   "random_sequence": "repurposed_structures:chests",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "repurposed_structures"
+    }
+  ],
   "pools": [
     {
       "rolls": {
@@ -92,7 +98,7 @@
           "type": "minecraft:item"
         },
         {
-          "name": "minecraft:emerald",
+          "name": "mysticalagriculture:emerald_essence",
           "type": "minecraft:item",
           "weight": 2,
           "functions": [
@@ -185,12 +191,6 @@
           ]
         }
       ]
-    }
-  ],
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "repurposed_structures"
     }
   ]
 }

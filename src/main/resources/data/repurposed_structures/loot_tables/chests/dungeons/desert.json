@@ -1,6 +1,12 @@
 {
   "type": "minecraft:chest",
   "random_sequence": "repurposed_structures:chests",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "repurposed_structures"
+    }
+  ],
   "pools": [
     {
       "rolls": {
@@ -139,7 +145,7 @@
           "weight": 10
         },
         {
-          "name": "minecraft:redstone",
+          "name": "mysticalagriculture:redstone_essence",
           "type": "minecraft:item",
           "weight": 15,
           "functions": [
@@ -364,12 +370,6 @@
           "weight": 10
         }
       ]
-    }
-  ],
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "repurposed_structures"
     }
   ]
 }

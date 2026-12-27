@@ -1,6 +1,12 @@
 {
   "type": "minecraft:chest",
   "random_sequence": "repurposed_structures:chests",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "repurposed_structures"
+    }
+  ],
   "pools": [
     {
       "rolls": {
@@ -24,7 +30,7 @@
           ]
         },
         {
-          "name": "minecraft:ink_sac",
+          "name": "mysticalagriculture:squid_essence",
           "type": "minecraft:item",
           "weight": 4
         },
@@ -403,7 +409,7 @@
           ]
         },
         {
-          "name": "minecraft:emerald",
+          "name": "mysticalagriculture:emerald_essence",
           "type": "minecraft:item",
           "weight": 8,
           "functions": [
@@ -436,12 +442,6 @@
           ]
         }
       ]
-    }
-  ],
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "repurposed_structures"
     }
   ]
 }

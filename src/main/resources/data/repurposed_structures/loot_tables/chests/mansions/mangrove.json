@@ -1,6 +1,12 @@
 {
   "type": "minecraft:chest",
   "random_sequence": "repurposed_structures:chests",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "repurposed_structures"
+    }
+  ],
   "pools": [
     {
       "rolls": {
@@ -114,7 +120,7 @@
           "weight": 20
         },
         {
-          "name": "minecraft:slime_ball",
+          "name": "mysticalagriculture:slime_essence",
           "type": "minecraft:item",
           "weight": 20,
           "functions": [
@@ -328,12 +334,6 @@
           ]
         }
       ]
-    }
-  ],
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "repurposed_structures"
     }
   ]
 }

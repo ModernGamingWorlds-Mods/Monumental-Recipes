@@ -1,6 +1,12 @@
 {
   "type": "minecraft:chest",
   "random_sequence": "repurposed_structures:chests",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "repurposed_structures"
+    }
+  ],
   "pools": [
     {
       "rolls": {
@@ -130,7 +136,7 @@
           "weight": 2
         },
         {
-          "name": "minecraft:obsidian",
+          "name": "mysticalagriculture:obsidian_essence",
           "type": "minecraft:item",
           "weight": 2,
           "functions": [
@@ -306,12 +312,6 @@
           "weight": 15
         }
       ]
-    }
-  ],
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "repurposed_structures"
     }
   ]
 }

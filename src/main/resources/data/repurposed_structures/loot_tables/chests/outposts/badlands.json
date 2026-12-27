@@ -1,6 +1,12 @@
 {
   "type": "minecraft:chest",
   "random_sequence": "repurposed_structures:chests",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "repurposed_structures"
+    }
+  ],
   "pools": [
     {
       "rolls": {
@@ -23,7 +29,7 @@
       },
       "entries": [
         {
-          "name": "minecraft:gold_ore",
+          "name": "mysticalagriculture:gold_essence",
           "type": "minecraft:item",
           "weight": 7,
           "functions": [
@@ -241,12 +247,6 @@
           ]
         }
       ]
-    }
-  ],
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "repurposed_structures"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "category": "misc",
   "ingredients": [
     {
-      "item": "minecraft:bowl"
+      "tag": "forge:bowls"
     },
     {
       "item": "minecraft:beetroot"
@@ -25,6 +25,7 @@
     }
   ],
   "result": {
-    "item": "minecraft:beetroot_soup"
+    "item": "minecraft:beetroot_soup",
+    "count": 1
   }
 }

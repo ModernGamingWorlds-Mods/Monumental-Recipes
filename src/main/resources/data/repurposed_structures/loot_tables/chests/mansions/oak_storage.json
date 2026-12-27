@@ -1,6 +1,12 @@
 {
   "type": "minecraft:chest",
   "random_sequence": "repurposed_structures:chests",
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "repurposed_structures"
+    }
+  ],
   "pools": [
     {
       "rolls": 3,
@@ -10,7 +16,7 @@
           "weight": 1000
         },
         {
-          "name": "minecraft:apple",
+          "name": "mysticalagriculture:spider_essence",
           "type": "minecraft:item",
           "weight": 60
         },
@@ -126,12 +132,6 @@
           ]
         }
       ]
-    }
-  ],
-  "conditions": [
-    {
-      "type": "forge:mod_loaded",
-      "modid": "repurposed_structures"
     }
   ]
 }
