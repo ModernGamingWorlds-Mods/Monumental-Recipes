@@ -204,6 +204,10 @@
 
 ## Version 1.0.53
 - (1.20.1) Added Loot Table revamp
+- Bumped version
+
+## Version 1.0.54
+- (1.20.1) Added Loot Table revamp
 - (1.20.1) Fixed broken elven trade recipes
 - (1.20.1) Removed conflicting recipes
 - (1.20.1) Added missing items to forge or c tags
