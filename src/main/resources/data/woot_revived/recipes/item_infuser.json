@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "woot_revived",
+  "category": "misc",
+  "pattern": [
+    " # ",
+    "ABA",
+    " C "
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:dropper"
+    },
+    "A": {
+      "tag": "monumental_recipes:pistons"
+    },
+    "B": {
+      "item": "woot_revived:factory_base"
+    },
+    "C": {
+      "tag": "forge:buckets/empty"
+    }
+  },
+  "result": {
+    "item": "woot_revived:item_infuser",
+    "count": 1
+  }
+}

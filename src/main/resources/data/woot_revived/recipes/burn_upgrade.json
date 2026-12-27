@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "woot_revived",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "ABA",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:buckets/lava"
+    },
+    "A": {
+      "item": "minecraft:fire_charge"
+    },
+    "B": {
+      "item": "woot_revived:upgrade_base"
+    }
+  },
+  "result": {
+    "item": "woot_revived:burn_upgrade",
+    "count": 1
+  }
+}

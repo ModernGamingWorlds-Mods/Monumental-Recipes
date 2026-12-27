@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " #A",
+    "#A#",
+    "B# "
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:buckets/lava"
+    },
+    "A": {
+      "tag": "forge:nether_stars"
+    },
+    "B": {
+      "tag": "forge:rods/wooden"
+    }
+  },
+  "result": {
+    "item": "wstweaks:lava_blade",
+    "count": 1
+  }
+}

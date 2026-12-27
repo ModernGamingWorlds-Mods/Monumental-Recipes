@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "woot_revived",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "ABA",
+    "#A#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:rods/wooden"
+    },
+    "A": {
+      "tag": "forge:ingots/iron"
+    },
+    "B": {
+      "item": "woot_revived:copper_looting_upgrade"
+    }
+  },
+  "result": {
+    "item": "woot_revived:iron_looting_upgrade",
+    "count": 1
+  }
+}

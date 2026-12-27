@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "woot_revived",
+  "category": "misc",
+  "pattern": [
+    "#A#",
+    "#B#",
+    "#C#"
+  ],
+  "key": {
+    "#": {
+      "tag": "forge:books"
+    },
+    "A": {
+      "tag": "monumental_recipes:pistons"
+    },
+    "B": {
+      "item": "woot_revived:factory_base"
+    },
+    "C": {
+      "tag": "forge:buckets/empty"
+    }
+  },
+  "result": {
+    "item": "woot_revived:enchanted_liquifier",
+    "count": 1
+  }
+}

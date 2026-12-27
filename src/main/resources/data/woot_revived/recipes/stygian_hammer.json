@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "woot_revived",
+  "category": "misc",
+  "pattern": [
+    " #A",
+    " B#",
+    "B  "
+  ],
+  "key": {
+    "#": {
+      "item": "woot_revived:stygian_ingot"
+    },
+    "A": {
+      "item": "woot_revived:stygian_block"
+    },
+    "B": {
+      "tag": "forge:rods/wooden"
+    }
+  },
+  "result": {
+    "item": "woot_revived:stygian_hammer",
+    "count": 1
+  }
+}

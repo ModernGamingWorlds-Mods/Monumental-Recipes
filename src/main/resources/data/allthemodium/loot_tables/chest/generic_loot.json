@@ -23,7 +23,7 @@
         },
         {
           "type": "item",
-          "name": "mysticalagriculture:gold_essence",
+          "name": "minecraft:gold_ingot",
           "functions": [
             {
               "function": "set_count",
