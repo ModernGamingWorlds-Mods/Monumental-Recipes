@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "the_bumblezone:structures",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "name": "mysticalagriculture:diamond_essence",
+          "type": "minecraft:item",
+          "weight": 1
+        },
+        {
+          "name": "mysticalagriculture:emerald_essence",
+          "type": "minecraft:item",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}
